@@ -1,0 +1,1385 @@
+{
+ "sc_2col": {
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 28,
+    "instructions": "Foundation: With Colour 1, Ch 29.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across. Fasten off, weave in ends (on the side you were looking at as you worked this row: it goes inside).",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 28,
+    "instructions": "Foundation: With Colour 2, Ch 29.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 42,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 43,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 44,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 45,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 46,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 47,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 48,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 49,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 50,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 51,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 52,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 53,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 54,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 55,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 56,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 57,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 58,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 59,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 60,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 61,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 62,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 63,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 64,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 65,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 66,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 67,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 68,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across. Do not fasten off.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 69,
+    "stitch_count": 0,
+    "instructions": "Line up the squares: Hold each square with the side you were looking at as you worked its last row facing you. Lay Square 2 on top of Square 1, both the same way up with the foundation chains together along the bottom, so the loop on your hook sits over the corner where you fastened off Square 1. The joining round and hanging loop carry on in Colour 2, so they show as a thin Colour 2 edge around the Colour 1 side.",
+    "section": "Finishing"
+   },
+   {
+    "row_number": 70,
+    "stitch_count": 126,
+    "instructions": "Joining round: Work every stitch through both layers: insert the hook through Square 2, then through the matching stitch, row-end or chain of Square 1 behind it. Ch 1, do not turn, 2 sc in the last st you worked (first corner begun), working down the side edge, sc in each of next 31 row-ends, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in the end chain of the foundation (corner: the chain under the end st of the first row, not the slip knot or the skipped chain), working into the other side of the foundation chain, sc in each of next 26 chains, 3 sc in the last chain (corner: the chain under the other end st of the first row, not the slip knot or the skipped chain), working up the other side edge, sc in each of next 31 row-ends, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in the first st of the last row (corner), working across the last row, sc in each of next 26 sts, sc in the same st as the first 2 sc (first corner completed). Join with sl st to first sc. Potholder measures about 8 in / 20 cm square. (126 sts)",
+    "section": "Finishing"
+   },
+   {
+    "row_number": 71,
+    "stitch_count": 0,
+    "instructions": "Hanging loop: Ch 7, sl st in the same st as the join to form a loop. Fasten off and weave in the ends between the two layers.",
+    "section": "Finishing"
+   }
+  ]
+ },
+ "wcst_2col": {
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "wc st",
+    "definition": "waistcoat stitch (worked into the \"v\" post below rather than the top two loops)"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 27,
+    "instructions": "Foundation: With Colour 1, Ch 28.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 27,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across (sets up the posts wc st is worked into). Ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st (wc st: insert the hook straight through the centre of the st below, between its two legs just below its top two loops, rather than under those loops, so that on the side where the st shows a \"v\" you split the \"v\"), ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st. Fasten off, weave in ends (on the side you were looking at as you worked this row: it goes inside).",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 27,
+    "instructions": "Foundation: With Colour 2, Ch 28.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 27,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across (sets up the posts wc st is worked into). Ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st (wc st: insert the hook straight through the centre of the st below, between its two legs just below its top two loops, rather than under those loops, so that on the side where the st shows a \"v\" you split the \"v\"), ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 42,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 43,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 44,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 45,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 46,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 47,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 48,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 49,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 50,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 51,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 52,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 53,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 54,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 55,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 56,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 57,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 58,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 59,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 60,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 61,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 62,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 63,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 64,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 65,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 66,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 67,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 68,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 69,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 70,
+    "stitch_count": 27,
+    "instructions": "Sc in first st, wc st in each st to last st, sc in last st. Do not fasten off.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 71,
+    "stitch_count": 0,
+    "instructions": "Line up the squares: Hold each square with the side you were looking at as you worked its last row facing you. Lay Square 2 on top of Square 1, both the same way up with the foundation chains together along the bottom, so the loop on your hook sits over the corner where you fastened off Square 1. The joining round and hanging loop carry on in Colour 2, so they show as a thin Colour 2 edge around the Colour 1 side.",
+    "section": "Finishing"
+   },
+   {
+    "row_number": 72,
+    "stitch_count": 126,
+    "instructions": "Joining round: Work every stitch through both layers: insert the hook through Square 2, then through the matching stitch, row-end or chain of Square 1 behind it. Ch 1, do not turn, 2 sc in the last st you worked (first corner begun), working down the side edge, sc in each of next 32 row-ends, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in the end chain of the foundation (corner: the chain under the end st of the first row, not the slip knot or the skipped chain), working into the other side of the foundation chain, sc in each of next 25 chains, 3 sc in the last chain (corner: the chain under the other end st of the first row, not the slip knot or the skipped chain), working up the other side edge, sc in each of next 32 row-ends, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in the first st of the last row (corner), working across the last row, sc in each of next 25 sts, sc in the same st as the first 2 sc (first corner completed). Join with sl st to first sc. Potholder measures about 8 in / 20 cm square. (126 sts)",
+    "section": "Finishing"
+   },
+   {
+    "row_number": 73,
+    "stitch_count": 0,
+    "instructions": "Hanging loop: Ch 7, sl st in the same st as the join to form a loop. Fasten off and weave in the ends between the two layers.",
+    "section": "Finishing"
+   }
+  ]
+ },
+ "sc_1col": {
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 28,
+    "instructions": "Foundation: Ch 29.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across. Fasten off, leaving a long tail for weaving (about 6 in / 15 cm; you'll weave it in between the layers after joining).",
+    "section": "Square 1"
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 28,
+    "instructions": "Foundation: Ch 29.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 42,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 43,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 44,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 45,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 46,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 47,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 48,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 49,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 50,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 51,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 52,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 53,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 54,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 55,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 56,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 57,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 58,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 59,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 60,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 61,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 62,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 63,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 64,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 65,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 66,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 67,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 68,
+    "stitch_count": 28,
+    "instructions": "Sc in each st across. Do not fasten off.",
+    "section": "Square 2"
+   },
+   {
+    "row_number": 69,
+    "stitch_count": 0,
+    "instructions": "Line up the squares: Hold each square with the side you were looking at as you worked its last row facing you. Lay Square 2 on top of Square 1, both the same way up with the foundation chains together along the bottom, so the loop on your hook sits over the corner where you fastened off Square 1.",
+    "section": "Finishing"
+   },
+   {
+    "row_number": 70,
+    "stitch_count": 126,
+    "instructions": "Joining round: Work every stitch through both layers: insert the hook through Square 2, then through the matching stitch, row-end or chain of Square 1 behind it. Ch 1, do not turn, 2 sc in the last st you worked (first corner begun), working down the side edge, sc in each of next 31 row-ends, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in the end chain of the foundation (corner: the chain under the end st of the first row, not the slip knot or the skipped chain), working into the other side of the foundation chain, sc in each of next 26 chains, 3 sc in the last chain (corner: the chain under the other end st of the first row, not the slip knot or the skipped chain), working up the other side edge, sc in each of next 31 row-ends, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in the first st of the last row (corner), working across the last row, sc in each of next 26 sts, sc in the same st as the first 2 sc (first corner completed). Join with sl st to first sc. Potholder measures about 8 in / 20 cm square. (126 sts)",
+    "section": "Finishing"
+   },
+   {
+    "row_number": 71,
+    "stitch_count": 0,
+    "instructions": "Hanging loop: Ch 7, sl st in the same st as the join to form a loop. Fasten off and weave in the ends between the two layers.",
+    "section": "Finishing"
+   }
+  ]
+ }
+}
