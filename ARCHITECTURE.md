@@ -5059,3 +5059,28 @@ and nothing else; 288 generated cases (4 stitches, 4 gauges, 1–12 in, one and 
 colours) PASS. 585 tests pass. Coverage:
 tests/test_potholder_joining_round.py (fixtures copied verbatim from the
 builder, one mutation per number or clause).
+
+## Two-word and digit keys in the abbreviation line (2026-11-28)
+
+`_parse_abbreviations` split the ABBREVIATIONS line at a comma only when a
+one-word, letters-only key followed it (`[a-z]{1,8}`). loopdreams' legend
+(deriveLegendEntries) has keys of two words (sl st, bl sc, fl sc, wc st, sh
+st, reverse sc) and keys with a digit (sc2tog and the other decreases), and
+each one stayed inside the entry before it. "ch = chain, sl st = slip stitch"
+read as `ch` → "chain, sl st = slip stitch". Of the legend's 14 entries for
+those stitches, 7 reached the key.
+
+A comma now also starts an entry before a key of letters and digits, and
+before a key of two or three words followed by " = ". A multi-word key only
+counts before "=", the separator from_pattern_json writes, so prose such as
+", pull up: a loop" inside a definition stays put.
+
+Nothing changed in the results. sl st, bl sc, fl sc and wc st are all in
+ALL_KNOWN_TOKENS, so their absence never raised "never defined". The
+difference shows where the key's own content is read: custom compound
+tokens, one-stitch tokens, and the compound-construction check, which reads
+sh st's definition for its "5 dc". 306 payloads (the tests/data fixtures, 4
+potholder cases and 288 generated potholders) give identical statuses and
+issues before and after. The key gains sl st in 302, bl sc in 74, wc st in
+73, fl sc in 72 and sc2tog in 5, and loses nothing. Coverage:
+tests/test_abbreviation_line.py (the legend copied verbatim).
