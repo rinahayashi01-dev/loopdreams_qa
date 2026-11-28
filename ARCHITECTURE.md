@@ -5012,6 +5012,54 @@ zipper, hdc, bobble, built-in handles) all PASS; 6 were REVIEW before this.
 A pocket piece declaring one stitch too many still FAILs. Coverage:
 tests/test_tote_attaching_pocket.py.
 
+## The potholder's joining round (2026-11-28)
+
+loopdreams buildDoubleLayerPotholderRows joins its two squares with one sc
+round worked through both layers, labelled "Joining round:". No Finishing
+label knew it, so `_parse_finishing` read it as part of the line-up step's
+chunk and dropped it: nothing checked the round's total, its runs or its
+corners, and every potholder came back PASS whatever the round said. The
+crochet review that day found the round gave each side 31 row-ends of 33 rows
+without saying which two the corners take, so a maker reached each corner
+with a row-end still to work.
+
+`checks/joining_round.py` is a check of its own, run from `cli.py`. It reads
+the round from the Finishing section in the generator's exact shape
+(`_RE_JOINING_ROUND`) and checks only what the text states:
+
+- the corners and runs add up to the stated `(N sts)`;
+- each side is the squares' worked rows less 2, and names the skipped
+  row-ends (loopdreams `SIDE_SKIP`, the same clause as every square border);
+- the foundation-chain and last-row runs are the squares' stitch count less 2;
+- the four corners are the same size, and the first corner closes on the
+  number it opened with;
+- the squares are the same size (rows and stitches) as each other.
+
+A "Joining round:" in any other shape is a warning, never an error. So is a
+side clause other than `SIDE_SKIP`'s exact words: only no clause at all is an
+error. Where the
+corners sit, and whether a maker can find the matching stitch behind, isn't
+read: text can't settle it.
+
+Order matters, because the old round has no skip clause and FAILs here:
+
+- Batch-test runs after each loopdreams `main` deploy (or by hand), against
+  loopdreams_qa `main` as it is then, and any qa FAIL fails it. Merge this
+  only once loopdreams#900 has deployed and
+  `generate-pattern` is confirmed live with the new wording. Before that,
+  any loopdreams `main` push or manual run FAILs the three potholder cases.
+- Saved potholders keep the old wording (patterns are snapshots), so
+  `qa-triage.ts` reads every potholder made before that deploy as FAIL, and
+  none of them can be auto-passed. That's true of those rows, not a false
+  result, and merge order can't avoid it.
+
+Checks: the reworded builder's output PASSes for sc, bl sc and wc st in one
+and two colours; the previous wording FAILs on both sides' missing skip clause
+and nothing else; 288 generated cases (4 stitches, 4 gauges, 1–12 in, one and two
+colours) PASS. 585 tests pass. Coverage:
+tests/test_potholder_joining_round.py (fixtures copied verbatim from the
+builder, one mutation per number or clause).
+
 ## Two-word and digit keys in the abbreviation line (2026-11-28)
 
 `_parse_abbreviations` split the ABBREVIATIONS line at a comma only when a
