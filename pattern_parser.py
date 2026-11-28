@@ -243,7 +243,18 @@ def _parse_supplies_list(section: Section) -> dict:
 def _parse_abbreviations(section: Section) -> dict:
     blob = " ".join(section.raw_text.split("\n"))
     blob = re.sub(r"\s+", " ", blob).strip()
-    entries = re.split(r"\s*·\s*|\s*,\s*(?=[a-z]{1,8}\s*(?:=|:|-)\s)", blob)
+    # An entry starts after a comma at "abbr =", "abbr:" or "abbr -", the abbr
+    # one word of letters and digits ("sc2tog" too: letters only lost every
+    # decrease to the entry before it). A key of
+    # two or three words (loopdreams' "sl st", "bl sc", "wc st", "sh st",
+    # "reverse sc") only counts before " = ", the form from_pattern_json
+    # writes: read after ":" too, ", pull up: ..." inside a definition would
+    # start an entry. Without this, "ch = chain, sl st = slip stitch" read as
+    # one entry, and sl st was never in the key (2026-11-28).
+    entries = re.split(
+        r"\s*·\s*|\s*,\s*(?=[a-z][a-z0-9]{0,7}\s*(?:=|:|-)\s|[a-z][a-z0-9]{0,7}(?: [a-z][a-z0-9]{0,7}){1,2} = )",
+        blob,
+    )
     abbr_key = {}
     for entry in entries:
         entry = entry.strip()
