@@ -706,18 +706,28 @@ class TestSedgeStitchClauses(unittest.TestCase):
         self.assertEqual(same.consumes, 0)
         self.assertEqual(same.produces, 1)
 
-    def test_same_st_after_counted_chain_still_doubles(self):
-        # Regression guard: the ORIGINAL coaster idiom ("Ch 3 (counts as
-        # first dc), dc in same st" -- a turning-chain increase) must keep
-        # its existing, hand-verified doubled produces. The preceding
-        # clause here is "counted_chain", not "positional_single", so the
-        # new same-spot reinterpretation must not fire.
+    def test_same_st_after_counted_chain_is_one_st(self):
+        # "Ch 3 (counts as first dc), dc in same st": the labelled chain is
+        # already the first dc (produces 1, consumes 0), so the dc in its base
+        # adds 1 st and takes that 1 slot -- 2 sts from 1. This guard used to
+        # pin the bare-chain doubling (consumes 1, produces 2) here, calling it
+        # the coaster's idiom, but the coaster has only ever written a BARE
+        # "Ch 3, dc in same st" (that form still doubles, below). The doubled
+        # reading counted the labelled chain twice, so every labelled increase
+        # round came out one over (loopdreams Placemat review, 2026-11-28).
         clauses = tokenize_round("Ch 3 (counts as first dc), dc in same st")
         self.assertEqual(len(clauses), 2)
         same = clauses[1]
         self.assertEqual(same.clause_type, "positional_single")
         self.assertEqual(same.consumes, 1)
-        self.assertEqual(same.produces, 2)
+        self.assertEqual(same.produces, 1)
+
+    def test_same_st_after_bare_chain_still_doubles(self):
+        # The coaster's real increase opener: the unlabelled chain is credited
+        # through this clause, as it always has been.
+        clauses = tokenize_round("Ch 3, dc in same st")
+        same = clauses[1]
+        self.assertEqual((same.consumes, same.produces), (1, 2))
 
     def test_same_st_in_isolation_still_doubles(self):
         # Regression guard, same real sample as test_shawl_coaster_

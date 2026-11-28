@@ -5084,3 +5084,28 @@ potholder cases and 288 generated potholders) give identical statuses and
 issues before and after. The key gains sl st in 302, bl sc in 74, wc st in
 73, fl sc in 72 and sc2tog in 5, and loses nothing. Coverage:
 tests/test_abbreviation_line.py (the legend copied verbatim).
+
+## A labelled chain before "dc in same st" (2026-11-28)
+
+"Ch 3, dc in same st" is a joined round's increase opener: the chain and the
+dc share the base st. The bare chain parses as a plain chain (0 consumed,
+0 produced), and the `same_st` clause after it doubles (1 consumed,
+2 produced), so the unlabelled chain is counted through it. A labelled chain,
+"Ch 3 (counts as first dc)", is a `counted_chain` that already produces its 1
+st. The `same_st` after it still doubled, so the chain counted twice and every
+labelled increase round read one over: 25 for a 24-dc round 2. Because of
+this, loopdreams left the circle's increase rounds bare (Placemat review,
+2026-11-28), though its house rule asks joined rounds to say their convention.
+
+After a `counted_chain`, `same_st` now consumes 1 and produces 1: 2 sts from 1.
+`test_same_st_after_counted_chain_still_doubles` pinned the old reading as the
+coaster's idiom. The coaster has only ever written the bare chain, which still
+doubles. The test is now `test_same_st_after_counted_chain_is_one_st`, with a
+bare-chain twin.
+
+Nothing changed in the results. No generator text writes a labelled chain
+before "in same st" today. 196 batch payloads, the 98 cases from the deployed
+generator and the 98 from loopdreams#902's branch, give identical statuses and
+issues before and after. Coverage: tests/test_counted_chain_same_st_rounds.py.
+It checks that a labelled circle passes, that the bare one still passes, and
+that a labelled round one over or one under still FAILs.

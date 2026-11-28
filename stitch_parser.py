@@ -1234,9 +1234,10 @@ def tokenize_round(raw_text: str, custom_compound: frozenset = frozenset()) -> l
     # around_post -- all tagged clause_type="positional_single") is case
     # (b) from patterns.same_st's own comment: two DIFFERENT stitches
     # sharing the one spot the preceding clause already paid for, not a
-    # turning-chain increase. Reclassify to that non-doubled reading here;
-    # everything else (no preceding clause, or preceded by a chain/
-    # counted_chain/anything not itself a single real stitch pickup) keeps
+    # turning-chain increase. Reclassify to that non-doubled reading here.
+    # After a counted_chain it is 1 st into the chain's slot (see that arm).
+    # Everything else (no preceding clause, or preceded by a plain chain/
+    # anything not itself a single real stitch pickup) keeps
     # the original, historically-verified turning-chain-increase doubling,
     # just relabelled to the normal "positional_single" type so downstream
     # consumers (checks/stitch_count.py) never need to know the provisional
@@ -1248,6 +1249,21 @@ def tokenize_round(raw_text: str, custom_compound: frozenset = frozenset()) -> l
             canon, is_compound, c, prod = _stitch_lookup(clause.stitch, custom_compound)
             clauses[i] = replace(
                 clause, clause_type="positional_single", consumes=0, produces=prod,
+                unverifiable_reason=None if prod is not None else
+                f"'{canon}' has no fixed consumes/produces ratio",
+            )
+        elif i > 0 and clauses[i - 1].clause_type == "counted_chain":
+            # "Ch 3 (counts as first dc), dc in same st": the labelled chain
+            # already IS the first dc (produces 1, consumes 0), so the dc in
+            # its base is one more stitch in that one slot -- 2 sts from 1,
+            # not the bare "Ch 3, dc in same st" doubling, which credits the
+            # unlabelled chain through this clause. Keeping the doubling here
+            # counted the chain twice: every round one over (loopdreams
+            # Placemat review, 2026-11-28, where it kept the circle's
+            # increase rounds from saying their chain counts).
+            canon, is_compound, c, prod = _stitch_lookup(clause.stitch, custom_compound)
+            clauses[i] = replace(
+                clause, clause_type="positional_single", consumes=1, produces=prod,
                 unverifiable_reason=None if prod is not None else
                 f"'{canon}' has no fixed consumes/produces ratio",
             )
