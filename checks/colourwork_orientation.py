@@ -563,9 +563,11 @@ def _rot180(g):
 # read the same way up (loopdreams #477). Detected from the assembly row rather
 # than from a template name, which this tool never sees.
 _RE_FOLDED = re.compile(r"Fold it in half", re.I)
+# A bobble tote (see the fold-row note in _candidate_expectations).
+_RE_BOBBLE_ROW = re.compile(r"\bbobble in next st\b", re.I)
 
 
-def _candidate_expectations(design, width, rows, folded, even_stripes=False):
+def _candidate_expectations(design, width, rows, folded, even_stripes=False, fold_row=False):
     """The working-order fabric each plausible layout would produce. The first
     is correct; the rest exist only to name the failure when it is one of the
     known orientation mistakes rather than arbitrary noise."""
@@ -584,9 +586,18 @@ def _candidate_expectations(design, width, rows, folded, even_stripes=False):
         # reported a real tote as wrong. The generator composes the two faces at
         # their natural height and resamples the pair to the body's row count
         # (buildToteBagColourRows), so this does the same.
+        #
+        # A bobble tote's odd row is a closing plain sc row at the rim (loopdreams
+        # #909, 2026-12-02), and the generator puts the design's extra row AT THE
+        # FOLD instead -- the second face's bottom design row repeated -- so the
+        # two faces stay exact mirror images. Stretching the pair there would
+        # expect the second face one row out of line and FAIL a correct tote.
         half = _resize_nn(g, width, rows // 2)
-        image = half + (_rot180(half) if rotate else half)
-        if len(image) != rows:
+        second = _rot180(half) if rotate else half
+        image = half + second
+        if fold_row and len(image) + 1 == rows:
+            image = half + [list(second[0])] + second
+        elif len(image) != rows:
             image = _resize_nn(image, width, rows)
         return to_working_order(image)
 
@@ -751,6 +762,8 @@ def check(pattern) -> list:
 
 def _check_panel(pattern, design, source) -> list:
     folded = any(_RE_FOLDED.search(r.get("instructions") or "") for r in source)
+    # Read from the rows, as `folded` is: a folded panel worked in bobble.
+    fold_row = folded and any(_RE_BOBBLE_ROW.search(r.get("instructions") or "") for r in source)
 
     actual, width, carried, unread, blind = [], None, None, [], []
     # A V-neck Front narrows at its centre-front edge. Its narrower rows are the
@@ -869,7 +882,7 @@ def _check_panel(pattern, design, source) -> list:
         # something was named: say what could not be checked, do not diagnose.
         return _blind_rows(blind) + _coverage(actual, unread)
     return _blind_rows(blind) + _compare(pattern, design, actual, width, folded, unread, directs,
-                                         drops=drops, section=section)
+                                         drops=drops, section=section, fold_row=fold_row)
 
 
 # Each may carry ONE bracketed note between the colour and what follows
@@ -1066,7 +1079,8 @@ def _tidy_neck_edge(row, at_end, min_run):
     return row
 
 
-def _compare(pattern, design, actual, width, folded, unread=(), directs=None, drops=None, section=None) -> list:
+def _compare(pattern, design, actual, width, folded, unread=(), directs=None, drops=None, section=None,
+             fold_row=False) -> list:
     """Compare the fabric the instructions make against the design.
 
     Every row is checked at ITS OWN colour resolution, and the expectation for
@@ -1090,13 +1104,13 @@ def _compare(pattern, design, actual, width, folded, unread=(), directs=None, dr
     # A whole flat piece's horizontal stripes come in row pairs (resizeGridNN's
     # evenStripes); a garment panel or a folded tote is resampled plainly.
     even = section is None and not folded
-    base = dict(_candidate_expectations(labelled, width, rows, folded, even))
-    names = [name for name, _ in _candidate_expectations(labelled, width, rows, folded, even)]
+    base = dict(_candidate_expectations(labelled, width, rows, folded, even, fold_row))
+    names = [name for name, _ in _candidate_expectations(labelled, width, rows, folded, even, fold_row)]
     if drops and any(d > 0 for d in drops):
         base = {name: _shape_expectation(g, drops, section) for name, g in base.items()}
     # Only the single-resample rows need their own expectation grid.
     resolutions = {len(a) for a, d in zip(actual, directs) if a is not None and d}
-    per_res = {res: dict(_candidate_expectations(labelled, res, rows, folded, even)) for res in resolutions}
+    per_res = {res: dict(_candidate_expectations(labelled, res, rows, folded, even, fold_row)) for res in resolutions}
 
     # A narrowed direct row (sedge, shell) of a V-neck Front. The generator lays
     # the design out at the panel's FULL width, cuts the V's cells from the
@@ -1133,7 +1147,7 @@ def _compare(pattern, design, actual, width, folded, unread=(), directs=None, dr
             at_end = (section == "Right Front") == (i % 2 == 0)
             tidied = _tidy_neck_edge(expected, at_end, 2 if textured else 3)
             if len(a) not in per_res:
-                per_res[len(a)] = dict(_candidate_expectations(labelled, len(a), rows, folded, even))
+                per_res[len(a)] = dict(_candidate_expectations(labelled, len(a), rows, folded, even, fold_row))
             grid = [list(r) for r in per_res[len(a)][names[0]]]
             grid[i] = tidied
             per_res[len(a)][names[0]] = grid

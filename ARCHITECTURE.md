@@ -5109,3 +5109,27 @@ generator and the 98 from loopdreams#902's branch, give identical statuses and
 issues before and after. Coverage: tests/test_counted_chain_same_st_rounds.py.
 It checks that a labelled circle passes, that the bare one still passes, and
 that a labelled round one over or one under still FAILs.
+
+## A bobble tote's extra row at the fold (2026-12-02)
+
+loopdreams#909 ends every bobble tote's body on a closing plain sc row, so a
+bobble tote's body is an odd number of rows, like linen's. The generator puts
+the design's extra row at the fold. It repeats the second face's bottom design
+row, so both faces stay mirror images and the stripes meet at the side seams.
+qa composed every odd folded panel linen's way, by stretching the pair of faces
+to the body's row count. That expects the second face one row out of line, so
+the post-merge batch run turned "Tote Bag — colourwork, bobble" PASS → FAIL
+("Row 73: the design calls for Colour 2 there").
+
+`_check_panel` now reads `fold_row` from the rows: a folded panel with a
+"bobble in next st" row. `_candidate_expectations` then builds the panel image
+as `half + [second[0]] + second`. Linen and every other odd panel are still
+stretched. Bobble totes saved before #909 have an even body and are
+unaffected.
+
+Results: the 98 cases from the deployed generator go from 97 PASS / 1 FAIL to
+98 PASS, and only that case changes. Coverage:
+tests/test_tote_bobble_fold_row.py, with real builder output. A correct
+striped bobble tote passes. The layout #909 rejected (the second face stretched
+a row) FAILs. The old code got both backwards: the correct tote FAILed and the
+misaligned one PASSed.
