@@ -1,0 +1,688 @@
+{
+ "bobble-stripes": {
+  "title": "Tote Bag -- bobble-stripes",
+  "gauge_sts_per_in": 2.84,
+  "gauge_rows_per_in": 3.2,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5.0 mm (H-8)",
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "bobble",
+    "definition": "bobble (5 incomplete dc in same st, yo pull through all loops)"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rep",
+    "definition": "repeat"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "design_grid": [
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ]
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 18,
+    "instructions": "Foundation: With Colour 1, Ch 19.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 18,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. The right side (RS) is the side on which this row ends at the right-hand edge when the foundation is at the bottom and on which the design reads the right way round once the panel is folded; clip a marker to it. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 18,
+    "instructions": "With Colour 2, 2 sc in next 2 sts; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 6 more times; 2 sc in next 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts, changing to Colour 1 in the last st (before you start that st, cut Colour 1 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 18,
+    "instructions": "With Colour 1, 18 sc in next 18 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 2 in the last st (before you start that st, cut Colour 2 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 18,
+    "instructions": "With Colour 2, 2 sc in next 2 sts; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 6 more times; 2 sc in next 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st, changing to Colour 1 in the last st (before you start that st, cut Colour 1 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 18,
+    "instructions": "With Colour 1, 18 sc in next 18 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 2 in the last st (before you start that st, cut Colour 2 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 18,
+    "instructions": "With Colour 2, sc in first st; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 7 more times; sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st, changing to Colour 1 in the last st (before you start that st, cut Colour 1 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 18,
+    "instructions": "With Colour 1 (cut Colour 2, leaving a 6 in / 15 cm tail \u2014 it is not used again on this piece), 18 sc in next 18 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Fasten off.",
+    "section": null
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 28,
+    "instructions": "Foundation: Ch 29.",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (28 sts)",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 28,
+    "instructions": "Foundation: Ch 29.",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (28 sts)",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 18,
+    "instructions": "Assembly: Lay the finished panel flat with the RS (the side with the marker) facing down (WS facing up). Fold it in half so the two short edges meet at the top \u2014 the fold becomes the bottom of the bag. Pin the two open side edges together, matching row for row. Starting at the folded bottom and working up to the top opening, seam each side edge using mattress stitch or whip stitch (see Seaming Techniques). Weave in any remaining ends.",
+    "section": null
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 18,
+    "instructions": "Attaching Handle 1: Attach this handle to the inside of the front panel, placing the ends approx 9 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 6 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open.",
+    "section": null
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 18,
+    "instructions": "Attaching Handle 2: Attach this handle to the inside of the back panel, placing the ends approx 9 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 6 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open. Weave in all ends.",
+    "section": null
+   }
+  ]
+ },
+ "bobble-stripes-second-face-stretched": {
+  "title": "Tote Bag -- bobble-stripes-second-face-stretched",
+  "gauge_sts_per_in": 2.84,
+  "gauge_rows_per_in": 3.2,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5.0 mm (H-8)",
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "bobble",
+    "definition": "bobble (5 incomplete dc in same st, yo pull through all loops)"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rep",
+    "definition": "repeat"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "design_grid": [
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ]
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 18,
+    "instructions": "Foundation: With Colour 1, Ch 19.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 18,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. The right side (RS) is the side on which this row ends at the right-hand edge when the foundation is at the bottom and on which the design reads the right way round once the panel is folded; clip a marker to it. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 18,
+    "instructions": "With Colour 2, 2 sc in next 2 sts; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 6 more times; 2 sc in next 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts, changing to Colour 1 in the last st (before you start that st, cut Colour 1 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 18,
+    "instructions": "With Colour 1, 18 sc in next 18 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 2 in the last st (before you start that st, cut Colour 2 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 18,
+    "instructions": "With Colour 2, 2 sc in next 2 sts; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 6 more times; 2 sc in next 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 18,
+    "instructions": "With Colour 1, sc in first st; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 7 more times; sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts, changing to Colour 2 in the last st (before you start that st, cut Colour 2 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 18,
+    "instructions": "With Colour 2, 18 sc in next 18 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 18,
+    "instructions": "Sc in first st, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last st, 7 more times, sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across, changing to Colour 1 in the last st (before you start that st, cut Colour 1 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 18,
+    "instructions": "With Colour 1 (cut Colour 2, leaving a 6 in / 15 cm tail \u2014 it is not used again on this piece), sc in first st; *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * 7 more times; sc in last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 18,
+    "instructions": "Sc in each of first 2 sts, *bobble in next st ([yo, insert hook, yo, pull up loop, yo, pull through 2 loops] 5 times in same st, yo, pull through all 6 loops), sc in next st; rep from * to last 2 sts, 6 more times, sc in each of last 2 sts. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 18,
+    "instructions": "Sc in each st across. Fasten off.",
+    "section": null
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 28,
+    "instructions": "Foundation: Ch 29.",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (28 sts)",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 28,
+    "instructions": "Foundation: Ch 29.",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 28,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (28 sts)",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 18,
+    "instructions": "Assembly: Lay the finished panel flat with the RS (the side with the marker) facing down (WS facing up). Fold it in half so the two short edges meet at the top \u2014 the fold becomes the bottom of the bag. Pin the two open side edges together, matching row for row. Starting at the folded bottom and working up to the top opening, seam each side edge using mattress stitch or whip stitch (see Seaming Techniques). Weave in any remaining ends.",
+    "section": null
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 18,
+    "instructions": "Attaching Handle 1: Attach this handle to the inside of the front panel, placing the ends approx 9 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 6 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open.",
+    "section": null
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 18,
+    "instructions": "Attaching Handle 2: Attach this handle to the inside of the back panel, placing the ends approx 9 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 6 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open. Weave in all ends.",
+    "section": null
+   }
+  ]
+ }
+}
