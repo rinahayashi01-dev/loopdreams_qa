@@ -565,6 +565,8 @@ def _rot180(g):
 _RE_FOLDED = re.compile(r"Fold it in half", re.I)
 # A bobble tote (see the fold-row note in _candidate_expectations).
 _RE_BOBBLE_ROW = re.compile(r"\bbobble in next st\b", re.I)
+# A linen (moss) tote: its offset rows work into the ch-1 sps below.
+_RE_LINEN_ROW = re.compile(r"\bsc in next ch-1 sp\b", re.I)
 
 
 def _candidate_expectations(design, width, rows, folded, even_stripes=False, fold_row=False):
@@ -578,14 +580,13 @@ def _candidate_expectations(design, width, rows, folded, even_stripes=False, fol
         # One design per face, the first-worked face rotated so both read the
         # same way up, then composed into a single panel image.
         #
-        # The odd-row case is linen and is not a rounding wobble to be waved
-        # away: linen works one row MORE than the panel (its row 3 converts the
-        # plain setup row into the pattern), so a linen tote's body is always an
-        # odd number of rows. Falling back to the unfolded layout there compared
-        # a correct pattern against a design stretched over the whole panel and
-        # reported a real tote as wrong. The generator composes the two faces at
-        # their natural height and resamples the pair to the body's row count
-        # (buildToteBagColourRows), so this does the same.
+        # The odd-row case is not a rounding wobble to be waved away: linen
+        # works one row MORE than the panel (its row 3 converts the plain setup
+        # row into the pattern), and so does bobble (its closing sc row). Until
+        # 2026-12-02 the generator stretched the pair of faces to that row
+        # count, and linen totes saved before then keep that layout (see
+        # legacy_stretch in _compare). Now it puts the extra row at the fold
+        # (fold_row, below; toteDesignPanel in the generator).
         #
         # A bobble tote's odd row is a closing plain sc row at the rim (loopdreams
         # #909, 2026-12-02), and the generator puts the design's extra row AT THE
@@ -762,8 +763,13 @@ def check(pattern) -> list:
 
 def _check_panel(pattern, design, source) -> list:
     folded = any(_RE_FOLDED.search(r.get("instructions") or "") for r in source)
-    # Read from the rows, as `folded` is: a folded panel worked in bobble.
-    fold_row = folded and any(_RE_BOBBLE_ROW.search(r.get("instructions") or "") for r in source)
+    # Read from the rows, as `folded` is: a folded panel worked in bobble or
+    # linen. A linen tote saved before 2026-12-02 was stretched instead, and
+    # saved patterns keep their rows, so linen accepts that layout too.
+    texts = [r.get("instructions") or "" for r in source]
+    is_linen = folded and any(_RE_LINEN_ROW.search(t) for t in texts)
+    fold_row = folded and (is_linen or any(_RE_BOBBLE_ROW.search(t) for t in texts))
+    legacy_stretch = is_linen
 
     actual, width, carried, unread, blind = [], None, None, [], []
     # A V-neck Front narrows at its centre-front edge. Its narrower rows are the
@@ -882,7 +888,8 @@ def _check_panel(pattern, design, source) -> list:
         # something was named: say what could not be checked, do not diagnose.
         return _blind_rows(blind) + _coverage(actual, unread)
     return _blind_rows(blind) + _compare(pattern, design, actual, width, folded, unread, directs,
-                                         drops=drops, section=section, fold_row=fold_row)
+                                         drops=drops, section=section, fold_row=fold_row,
+                                         legacy_stretch=legacy_stretch)
 
 
 # Each may carry ONE bracketed note between the colour and what follows
@@ -1080,7 +1087,7 @@ def _tidy_neck_edge(row, at_end, min_run):
 
 
 def _compare(pattern, design, actual, width, folded, unread=(), directs=None, drops=None, section=None,
-             fold_row=False) -> list:
+             fold_row=False, legacy_stretch=False) -> list:
     """Compare the fabric the instructions make against the design.
 
     Every row is checked at ITS OWN colour resolution, and the expectation for
@@ -1156,6 +1163,14 @@ def _compare(pattern, design, actual, width, folded, unread=(), directs=None, dr
     correct_name = names[0]
     if _agrees_per_row(base, per_res, correct_name, actual, directs):
         return _coverage(actual, unread)
+    # A linen tote saved before its extra row moved to the fold (2026-12-02):
+    # the pair of faces stretched to the body's row count. Still a correct
+    # pattern as saved, so it passes; anything else is still checked below.
+    if legacy_stretch:
+        old = dict(_candidate_expectations(labelled, width, rows, folded, even, False))
+        old_res = {res: dict(_candidate_expectations(labelled, res, rows, folded, even, False)) for res in resolutions}
+        if _agrees_per_row(old, old_res, correct_name, actual, directs):
+            return _coverage(actual, unread)
 
     # Not the design. Before reporting a bare mismatch, see whether the fabric
     # matches one of the KNOWN wrong layouts -- naming the specific mistake is

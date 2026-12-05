@@ -5133,3 +5133,28 @@ tests/test_tote_bobble_fold_row.py, with real builder output. A correct
 striped bobble tote passes. The layout #909 rejected (the second face stretched
 a row) FAILs. The old code got both backwards: the correct tote FAILed and the
 misaligned one PASSed.
+
+## A linen tote's extra row at the fold too (2026-12-02)
+
+A linen tote's body is an odd number of rows (its row 3 converts the setup
+row), and the generator stretched the pair of faces to that count. That put the
+second face one row out of line, so stripes didn't meet at the side seams. With the
+generator's linen fold-row change, linen's extra row goes at the fold, as bobble's has since
+#909. qa now gives a folded panel with a "sc in next ch-1 sp" row the same
+`fold_row` layout. Saved patterns keep their rows, so a linen tote saved before
+the change is still correct as saved. For linen only (`legacy_stretch`),
+`_compare` therefore also accepts the old stretched layout before reporting a
+difference. Bobble never shipped a stretched odd body, so it gets no such
+fallback.
+
+The trade-off: because the stretched layout stays accepted for linen, qa can't
+catch the generator going back to it. The generator's own Deno test guards
+that instead (`toteDesignPanel` and the linen mirror test in
+tote-top-finish.test.ts).
+
+Merge order: this PR first, then the generator change. Without it the new linen
+tote FAILs, and with it the old one still passes. Results: the 98 cases from
+the deployed generator (old linen) and the 98 from the generator branch (new
+linen) all PASS. Coverage: tests/test_tote_linen_fold_row.py, with real builder
+output. The fold-row layout and the saved stretched layout pass, and the extra
+row at the rim (neither) FAILs.

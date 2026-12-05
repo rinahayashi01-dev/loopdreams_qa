@@ -1,0 +1,1175 @@
+{
+ "linen-stripes-fold-row": {
+  "title": "Tote Bag -- linen-stripes-fold-row",
+  "gauge_sts_per_in": 4,
+  "gauge_rows_per_in": 4,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5.0 mm (H-8)",
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "sp",
+    "definition": "space"
+   },
+   {
+    "abbr": "rep",
+    "definition": "repeat"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "design_grid": [
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ]
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 25,
+    "instructions": "Foundation: With Colour 1, Ch 26.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 25,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. The right side (RS) is the side on which this row ends at the right-hand edge when the foundation is at the bottom and on which the design reads the right way round once the panel is folded; clip a marker to it. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, skip 1 st, sc in next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 25,
+    "instructions": "With Colour 1, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st (before you start that st, cut Colour 1 where it hangs, leaving a 6 in / 15 cm tail; make the last yarn-over with the ball end, leaving a 6 in / 15 cm tail). Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 25,
+    "instructions": "With Colour 1, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 25,
+    "instructions": "With Colour 1 (cut Colour 2, leaving a 6 in / 15 cm tail \u2014 it is not used again on this piece), sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 42,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Fasten off.",
+    "section": null
+   },
+   {
+    "row_number": 43,
+    "stitch_count": 40,
+    "instructions": "Foundation: Ch 41.",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 44,
+    "stitch_count": 40,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (40 sts)",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 45,
+    "stitch_count": 40,
+    "instructions": "Foundation: Ch 41.",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 46,
+    "stitch_count": 40,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (40 sts)",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 47,
+    "stitch_count": 25,
+    "instructions": "Assembly: Lay the finished panel flat with the RS (the side with the marker) facing down (WS facing up). Fold it in half so the two short edges meet at the top \u2014 the fold becomes the bottom of the bag. Pin the two open side edges together, matching row for row. Starting at the folded bottom and working up to the top opening, seam each side edge using mattress stitch or whip stitch (see Seaming Techniques). Weave in any remaining ends.",
+    "section": null
+   },
+   {
+    "row_number": 48,
+    "stitch_count": 25,
+    "instructions": "Attaching Handle 1: Attach this handle to the inside of the front panel, placing the ends approx 12 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 8 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open.",
+    "section": null
+   },
+   {
+    "row_number": 49,
+    "stitch_count": 25,
+    "instructions": "Attaching Handle 2: Attach this handle to the inside of the back panel, placing the ends approx 12 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 8 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open. Weave in all ends.",
+    "section": null
+   }
+  ]
+ },
+ "linen-stripes-stretched-saved": {
+  "title": "Tote Bag -- linen-stripes-stretched-saved",
+  "gauge_sts_per_in": 4,
+  "gauge_rows_per_in": 4,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5.0 mm (H-8)",
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "sp",
+    "definition": "space"
+   },
+   {
+    "abbr": "rep",
+    "definition": "repeat"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "design_grid": [
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ]
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 25,
+    "instructions": "Foundation: With Colour 1, Ch 26.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 25,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. The right side (RS) is the side on which this row ends at the right-hand edge when the foundation is at the bottom and on which the design reads the right way round once the panel is folded; clip a marker to it. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, skip 1 st, sc in next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 25,
+    "instructions": "With Colour 1, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 25,
+    "instructions": "With Colour 1, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 25,
+    "instructions": "With Colour 1 (cut Colour 2, leaving a 6 in / 15 cm tail \u2014 it is not used again on this piece), sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 42,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Fasten off.",
+    "section": null
+   },
+   {
+    "row_number": 43,
+    "stitch_count": 40,
+    "instructions": "Foundation: Ch 41.",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 44,
+    "stitch_count": 40,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (40 sts)",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 45,
+    "stitch_count": 40,
+    "instructions": "Foundation: Ch 41.",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 46,
+    "stitch_count": 40,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (40 sts)",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 47,
+    "stitch_count": 25,
+    "instructions": "Assembly: Lay the finished panel flat with the RS (the side with the marker) facing down (WS facing up). Fold it in half so the two short edges meet at the top \u2014 the fold becomes the bottom of the bag. Pin the two open side edges together, matching row for row. Starting at the folded bottom and working up to the top opening, seam each side edge using mattress stitch or whip stitch (see Seaming Techniques). Weave in any remaining ends.",
+    "section": null
+   },
+   {
+    "row_number": 48,
+    "stitch_count": 25,
+    "instructions": "Attaching Handle 1: Attach this handle to the inside of the front panel, placing the ends approx 12 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 8 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open.",
+    "section": null
+   },
+   {
+    "row_number": 49,
+    "stitch_count": 25,
+    "instructions": "Attaching Handle 2: Attach this handle to the inside of the back panel, placing the ends approx 12 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 8 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open. Weave in all ends.",
+    "section": null
+   }
+  ]
+ },
+ "linen-stripes-extra-row-at-rim": {
+  "title": "Tote Bag -- linen-stripes-extra-row-at-rim",
+  "gauge_sts_per_in": 4,
+  "gauge_rows_per_in": 4,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5.0 mm (H-8)",
+  "abbreviations": [
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "sp",
+    "definition": "space"
+   },
+   {
+    "abbr": "rep",
+    "definition": "repeat"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227",
+   "#4F7942"
+  ],
+  "design_grid": [
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227",
+    "#C9A227"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ],
+   [
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942",
+    "#4F7942"
+   ]
+  ],
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 25,
+    "instructions": "Foundation: With Colour 1, Ch 26.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 25,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. The right side (RS) is the side on which this row ends at the right-hand edge when the foundation is at the bottom and on which the design reads the right way round once the panel is folded; clip a marker to it. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, skip 1 st, sc in next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 25,
+    "instructions": "With Colour 1, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 23,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 24,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 25,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 26,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 27,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 28,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 29,
+    "stitch_count": 25,
+    "instructions": "With Colour 1, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 30,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 31,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 32,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 2 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 33,
+    "stitch_count": 25,
+    "instructions": "With Colour 2, sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 34,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 35,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 36,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 37,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 38,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times, changing to Colour 1 in the last st. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 39,
+    "stitch_count": 25,
+    "instructions": "With Colour 1 (cut Colour 2, leaving a 6 in / 15 cm tail \u2014 it is not used again on this piece), sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 40,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 41,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 42,
+    "stitch_count": 25,
+    "instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 11 more times. Fasten off.",
+    "section": null
+   },
+   {
+    "row_number": 43,
+    "stitch_count": 40,
+    "instructions": "Foundation: Ch 41.",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 44,
+    "stitch_count": 40,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (40 sts)",
+    "section": "Handle 1"
+   },
+   {
+    "row_number": 45,
+    "stitch_count": 40,
+    "instructions": "Foundation: Ch 41.",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 46,
+    "stitch_count": 40,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and each ch across. Ch 1, turn. Work 5 more rows of sc (6 rows total). Fasten off. Fold the strip in half lengthwise (WS together) and whip stitch the long edges together for a doubled, reinforced strap. (40 sts)",
+    "section": "Handle 2"
+   },
+   {
+    "row_number": 47,
+    "stitch_count": 25,
+    "instructions": "Assembly: Lay the finished panel flat with the RS (the side with the marker) facing down (WS facing up). Fold it in half so the two short edges meet at the top \u2014 the fold becomes the bottom of the bag. Pin the two open side edges together, matching row for row. Starting at the folded bottom and working up to the top opening, seam each side edge using mattress stitch or whip stitch (see Seaming Techniques). Weave in any remaining ends.",
+    "section": null
+   },
+   {
+    "row_number": 48,
+    "stitch_count": 25,
+    "instructions": "Attaching Handle 1: Attach this handle to the inside of the front panel, placing the ends approx 12 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 8 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open.",
+    "section": null
+   },
+   {
+    "row_number": 49,
+    "stitch_count": 25,
+    "instructions": "Attaching Handle 2: Attach this handle to the inside of the back panel, placing the ends approx 12 sts in from each side seam (approx 3 in / 7.5 cm), with each end reaching approx 8 rows down from the top opening (approx 2 in / 5 cm), so the attachment sits on sturdier fabric instead of right at the edge. Check that the handle isn't twisted, then sew each end down with a double row of whip stitch, stitching through that panel only \u2014 keep the front and back panels separate so the bag opening stays open. Weave in all ends.",
+    "section": null
+   }
+  ]
+ }
+}
