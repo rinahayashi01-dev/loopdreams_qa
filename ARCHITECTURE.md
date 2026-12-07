@@ -5158,3 +5158,24 @@ the deployed generator (old linen) and the 98 from the generator branch (new
 linen) all PASS. Coverage: tests/test_tote_linen_fold_row.py, with real builder
 output. The fold-row layout and the saved stretched layout pass, and the extra
 row at the rim (neither) FAILs.
+
+## The length-check pointer is a note (2026-12-07)
+
+loopdreams is adding "(Check your length now: see Pattern Notes.)" to the row
+before a flat body's last row (Dishcloth, Blanket, Placemat, Scarf), after the
+turning chain. It sends the maker to a Pattern Note that says how long the
+piece should be and which rows to repeat if it's short (report 9bbcf5a3: an sc
+Dishcloth came out 4.75 in tall against 6). It names no stitch, but the parser
+read it as an unrecognized clause, so every such row would have gone from PASS
+to REVIEW. Probed before the generator change, as #875 taught.
+
+`_RE_LENGTH_CHECK_POINTER` reads that exact wording, brackets included, as a
+`note` (0 consumed, 0 produced), beside `_RE_BODY_LENGTH_CHECKPOINT`. Other
+wording is still a finding.
+
+Results: 22 dry-run payloads (Dishcloth in 14 stitches, Blanket dc and bobble,
+Placemat sc, Scarf with ribbing, fringe and tassels) give identical statuses
+and issues before and after on unchanged rows. With the pointer added they
+match the same rows without it. Coverage: tests/test_length_check_pointer.py
+(the pointer alone, rows with and without it count the same, near-miss
+wordings are not swallowed).
