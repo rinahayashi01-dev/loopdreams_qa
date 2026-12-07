@@ -247,6 +247,15 @@ _RE_COLOUR_DESIGNATOR = re.compile(
 _RE_BODY_LENGTH_CHECKPOINT = re.compile(
     r"^body\s+measures\s+approximately\s+[\d.]+\s*in(?:\s*/\s*[\d.]+\s*cm)?\.?$", re.I
 )
+# "(Check your length now: see Pattern Notes.)" -- loopdreams' pointer on the
+# row before a flat body's last row (Dishcloth, Blanket, Placemat, Scarf;
+# 2026-12-07), sending the maker to the Pattern Note that says how long the
+# piece should be and which rows to repeat if it's short. It names no stitch.
+# Anchored to the exact wording, brackets included, so nothing else can slip
+# through as a no-op.
+_RE_LENGTH_CHECK_POINTER = re.compile(
+    r"^\(check\s+your\s+length\s+now:\s+see\s+pattern\s+notes\.?\)\.?$", re.I
+)
 # "Magic ring" -- opens a continuous-spiral or joined-round construction
 # (real samples: Amigurumi Ball/Cone/Limb, Coaster, Mittens -- loopdreams
 # generate-pattern/builders.ts, Jul 29 batch). On its own it's a pure setup
@@ -1415,7 +1424,8 @@ def _classify(part: str, patterns: _Patterns, custom_compound: frozenset) -> Sti
     if (_RE_PLACE_MARKER.match(p) or _RE_RS_DESIGNATION.match(p)
             or _RE_INLINE_COLOUR_CHANGE.match(p) or _RE_COLOUR_DESIGNATOR.match(p)
             or _RE_WORKING_LAST_INTO_CH.match(p)
-            or _RE_BODY_LENGTH_CHECKPOINT.match(p) or _RE_DO_NOT_JOIN_OR_TURN.match(p)
+            or _RE_BODY_LENGTH_CHECKPOINT.match(p) or _RE_LENGTH_CHECK_POINTER.match(p)
+            or _RE_DO_NOT_JOIN_OR_TURN.match(p)
             or _RE_DO_NOT_TWIST.match(p)
             or _RE_OPPOSITE_SIDE_CHAIN.match(p) or _RE_STUFF_NOTE.match(p)
             or _RE_ROW_END_POSITION.match(p)):
