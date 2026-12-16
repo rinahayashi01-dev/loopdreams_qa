@@ -1,0 +1,1147 @@
+{
+ "shell-hdc-5in": {
+  "title": "Coaster (square) shell-hdc-5in",
+  "gauge_sts_per_in": 3.6,
+  "gauge_rows_per_in": 2.58,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "hdc",
+    "definition": "half double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "dc",
+    "definition": "double crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 13,
+    "instructions": "Ch 14.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 13,
+    "instructions": "Skip the first 2 chains from the hook (they count as this row's first stitch, so the foundation chain has 1 more chain than this row has stitches). Hdc in the next chain and in each ch across. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2 (the 2 chains skipped at the start of the previous row). Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Fasten off, weave in ends. Body measures approximately 4.25 in / 11 cm.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 98,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in next st, [sc in next st, skip next st, 7 dc in next st (shell made), skip next st] 2 times, sc in each of next 2 sts, 3 sc in corner st, [sc in next row-end, skip next row-end, 7 dc in next row-end (shell made)] 3 times, 3 sc in corner st, sc in next st, [sc in next st, skip next st, 7 dc in next st (shell made), skip next st] 2 times, sc in each of next 2 sts, 3 sc in corner st, [sc in next row-end, skip next row-end, 7 dc in next row-end (shell made)] 3 times, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (98 sts)",
+    "section": null
+   }
+  ]
+ },
+ "shell-sc-4in": {
+  "title": "Coaster (square) shell-sc-4in",
+  "gauge_sts_per_in": 3.68,
+  "gauge_rows_per_in": 4.4,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "dc",
+    "definition": "double crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 9,
+    "instructions": "Ch 10.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 9,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 9,
+    "instructions": "Sc in each st across. Fasten off, weave in ends. Body measures approximately 3.75 in / 9.5 cm.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 86,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in next st, [sc in next st, skip next st, 7 dc in next st (shell made), skip next st] 1 time, sc in each of next 2 sts, 3 sc in corner st, 1 sc in next row-end, [sc in next row-end, skip next row-end, 7 dc in next row-end (shell made), skip next row-end] 3 times, 1 sc in next row-end, 3 sc in corner st, sc in next st, [sc in next st, skip next st, 7 dc in next st (shell made), skip next st] 1 time, sc in each of next 2 sts, 3 sc in corner st, 1 sc in next row-end, [sc in next row-end, skip next row-end, 7 dc in next row-end (shell made), skip next row-end] 3 times, 1 sc in next row-end, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (86 sts)",
+    "section": null
+   }
+  ]
+ },
+ "shell-dc-4in-boosted-side": {
+  "title": "Coaster (square) shell-dc-4in-boosted-side",
+  "gauge_sts_per_in": 4,
+  "gauge_rows_per_in": 2,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "dc",
+    "definition": "double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 12,
+    "instructions": "Ch 14.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 12,
+    "instructions": "Skip the first 3 chains from the hook (they count as this row's first stitch, so the foundation chain has 2 more chains than this row has stitches). Dc in the next chain and in each ch across. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 12,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3 (the 3 chains skipped at the start of the previous row). Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 12,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 12,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 12,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 12,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 12,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Fasten off, weave in ends. Body measures approximately 3.5 in / 9 cm.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 96,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in next st, [sc in next st, skip next st, 7 dc in next st (shell made), skip next st] 2 times, sc in next st, 3 sc in corner st, 7 dc in next row-end (shell made), [sc in next row-end, 7 dc in next row-end (shell made)] 2 times, 1 sc in next row-end, 3 sc in corner st, sc in next st, [sc in next st, skip next st, 7 dc in next st (shell made), skip next st] 2 times, sc in next st, 3 sc in corner st, 7 dc in next row-end (shell made), [sc in next row-end, 7 dc in next row-end (shell made)] 2 times, 1 sc in next row-end, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (96 sts)",
+    "section": null
+   }
+  ]
+ },
+ "scallop-hdc-5in": {
+  "title": "Coaster (square) scallop-hdc-5in",
+  "gauge_sts_per_in": 3.6,
+  "gauge_rows_per_in": 2.58,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "hdc",
+    "definition": "half double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "dc",
+    "definition": "double crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 13,
+    "instructions": "Ch 14.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 13,
+    "instructions": "Skip the first 2 chains from the hook (they count as this row's first stitch, so the foundation chain has 1 more chain than this row has stitches). Hdc in the next chain and in each ch across. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2 (the 2 chains skipped at the start of the previous row). Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Fasten off, weave in ends. Body measures approximately 4.25 in / 11 cm.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 78,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in next st, [sl st in next st, skip next st, 5 dc in next st (scallop made), skip next st] 2 times, sc in each of next 2 sts, 3 sc in corner st, [sl st in next row-end, skip next row-end, 5 dc in next row-end (scallop made)] 3 times, 3 sc in corner st, sc in next st, [sl st in next st, skip next st, 5 dc in next st (scallop made), skip next st] 2 times, sc in each of next 2 sts, 3 sc in corner st, [sl st in next row-end, skip next row-end, 5 dc in next row-end (scallop made)] 3 times, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (78 sts)",
+    "section": null
+   }
+  ]
+ },
+ "scallop-dc-4in-boosted-side": {
+  "title": "Coaster (square) scallop-dc-4in-boosted-side",
+  "gauge_sts_per_in": 4,
+  "gauge_rows_per_in": 2,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "dc",
+    "definition": "double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 10,
+    "instructions": "Ch 12.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 10,
+    "instructions": "Skip the first 3 chains from the hook (they count as this row's first stitch, so the foundation chain has 2 more chains than this row has stitches). Dc in the next chain and in each ch across. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 10,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3 (the 3 chains skipped at the start of the previous row). Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 10,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 10,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 10,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 10,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Fasten off, weave in ends. Body measures approximately 3 in / 7.5 cm.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 70,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), [sl st in next st, skip next st, 5 dc in next st (scallop made), skip next st] 2 times, 3 sc in corner st, 5 dc in next row-end (scallop made), [sl st in next row-end, 5 dc in next row-end (scallop made)] 2 times, 3 sc in corner st, [sl st in next st, skip next st, 5 dc in next st (scallop made), skip next st] 2 times, 3 sc in corner st, 5 dc in next row-end (scallop made), [sl st in next row-end, 5 dc in next row-end (scallop made)] 2 times, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (70 sts)",
+    "section": null
+   }
+  ]
+ },
+ "picot-dc-5in": {
+  "title": "Coaster (square) picot-dc-5in",
+  "gauge_sts_per_in": 4,
+  "gauge_rows_per_in": 2,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "dc",
+    "definition": "double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 18,
+    "instructions": "Ch 20.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 18,
+    "instructions": "Skip the first 3 chains from the hook (they count as this row's first stitch, so the foundation chain has 2 more chains than this row has stitches). Dc in the next chain and in each ch across. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3 (the 3 chains skipped at the start of the previous row). Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 18,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Fasten off, weave in ends. Body measures approximately 4.5 in / 11 cm.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 58,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge with (ch 3, sl st in 3rd ch from hook) after every 3rd sc (picot made), to the next corner st, 3 sc in corner st, working 1 sc per row-end along side edge with (ch 3, sl st in 3rd ch from hook) after every 2nd sc (picot made), to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in corner st, sc in each st across flat edge with (ch 3, sl st in 3rd ch from hook) after every 3rd sc (picot made), to the next corner st, 3 sc in corner st, working 1 sc per row-end along side edge with (ch 3, sl st in 3rd ch from hook) after every 2nd sc (picot made), to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (58 sts)",
+    "section": null
+   }
+  ]
+ },
+ "crab-stitch-hdc-4in": {
+  "title": "Coaster (square) crab-stitch-hdc-4in",
+  "gauge_sts_per_in": 3.6,
+  "gauge_rows_per_in": 2.58,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "hdc",
+    "definition": "half double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "reverse sc",
+    "definition": "reverse single crochet (crab stitch): sc worked backwards along the round, from left to right (right to left if you crochet left-handed), each one into the next st in that direction"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 13,
+    "instructions": "Ch 14.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 13,
+    "instructions": "Skip the first 2 chains from the hook (they count as this row's first stitch, so the foundation chain has 1 more chain than this row has stitches). Hdc in the next chain and in each ch across. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2 (the 2 chains skipped at the start of the previous row). Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 13,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Fasten off, weave in ends. Body measures approximately 3.5 in / 9 cm.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 48,
+    "instructions": "Border: With RS facing and the row you just finished along the top, rejoin yarn in the st at its left-hand end (the right-hand end if you crochet left-handed, working right to left throughout) \u2014 that row is the stitch edge, not row-ends. Working left to right (do not turn), work reverse sc (crab st) in each st around \u2014 2 reverse sc in same corner st (first corner begun), reverse sc in each st across flat edge to the next corner st, 3 reverse sc in corner st, working 1 reverse sc per row-end along side edge to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), 3 reverse sc in corner st, reverse sc in each st across flat edge to the next corner st, 3 reverse sc in corner st, working 1 reverse sc per row-end along side edge to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), reverse sc in same corner st as the beginning (first corner completed). Join with sl st to first reverse sc. Fasten off, weave in ends. (48 sts)",
+    "section": null
+   }
+  ]
+ },
+ "ribbed-sc-5in": {
+  "title": "Coaster (square) ribbed-sc-5in",
+  "gauge_sts_per_in": 3.68,
+  "gauge_rows_per_in": 4.4,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 17,
+    "instructions": "Ch 18.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 17,
+    "instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 15,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 16,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 17,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 18,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 19,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 20,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across, ch 1, turn.",
+    "section": null
+   },
+   {
+    "row_number": 21,
+    "stitch_count": 17,
+    "instructions": "Sc in each st across. Fasten off, weave in ends. Body measures approximately 4.5 in / 11 cm.",
+    "section": null
+   },
+   {
+    "row_number": 22,
+    "stitch_count": 78,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in the back loop only of each st across flat edge to the next corner st, 3 sc in corner st, working 1 sc per row-end along side edge (row-ends have no back loop) to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in corner st, sc in the back loop only of each st across flat edge to the next corner st, 3 sc in corner st, working 1 sc per row-end along side edge (row-ends have no back loop) to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (78 sts)",
+    "section": null
+   }
+  ]
+ },
+ "plain-hdc-5in": {
+  "title": "Coaster (square) plain-hdc-5in",
+  "gauge_sts_per_in": 3.6,
+  "gauge_rows_per_in": 2.58,
+  "yarn_weight_name": "Medium",
+  "hook_label": "5 mm",
+  "abbreviations": [
+   {
+    "abbr": "hdc",
+    "definition": "half double crochet"
+   },
+   {
+    "abbr": "ch",
+    "definition": "chain"
+   },
+   {
+    "abbr": "sl st",
+    "definition": "slip stitch"
+   },
+   {
+    "abbr": "sc",
+    "definition": "single crochet"
+   },
+   {
+    "abbr": "st",
+    "definition": "stitch"
+   },
+   {
+    "abbr": "sts",
+    "definition": "stitches"
+   },
+   {
+    "abbr": "rs",
+    "definition": "right side"
+   },
+   {
+    "abbr": "ws",
+    "definition": "wrong side"
+   }
+  ],
+  "palette": [
+   "#C9A227"
+  ],
+  "design_grid": null,
+  "rows": [
+   {
+    "row_number": 1,
+    "stitch_count": 16,
+    "instructions": "Ch 17.",
+    "section": null
+   },
+   {
+    "row_number": 2,
+    "stitch_count": 16,
+    "instructions": "Skip the first 2 chains from the hook (they count as this row's first stitch, so the foundation chain has 1 more chain than this row has stitches). Hdc in the next chain and in each ch across. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 3,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2 (the 2 chains skipped at the start of the previous row). Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 4,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 5,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 6,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 7,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 8,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 9,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 10,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 11,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 12,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+    "section": null
+   },
+   {
+    "row_number": 13,
+    "stitch_count": 16,
+    "instructions": "Skip first st (the chain already \u2018fills\u2019 that slot), hdc in each st across to the ch-2 at the end of the row, hdc in top of the ch-2. Fasten off, weave in ends. Body measures approximately 4.75 in / 12 cm.",
+    "section": null
+   },
+   {
+    "row_number": 14,
+    "stitch_count": 60,
+    "instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) \u2014 that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge to the next corner st, 3 sc in corner st, working 1 sc per row-end along side edge to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), 3 sc in corner st, sc in each st across flat edge to the next corner st, 3 sc in corner st, working 1 sc per row-end along side edge to the next corner st, skipping the row-ends of the first and last rows (the corners cover them), sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (60 sts)",
+    "section": null
+   }
+  ]
+ }
+}

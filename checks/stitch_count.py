@@ -69,6 +69,7 @@ _DEDUPE_PREFIX = "Cannot verify stitch-count math for "
 _TOTE_PICKUP_ROUND = re.compile(r"^(?:Border|Top Band) Round 1$")
 _TOTE_HANDLE_EDGING = re.compile(r"^Handle \d+ Edging$")
 # A scarf's fringe/tassels end-prep row (pattern_parser._RE_END_PREP_ROW).
+_BODY_ROW = re.compile(r"^Rows? \d")
 _END_PREP_LABEL = re.compile(r"^(?:Fringe|Tassels) prep, (first|second) end$")
 _TOTE_FINISH_LABEL = re.compile(r"^(?:(?:Border|Top Band|Strap) Round \d+|Handle Round|Edging Round|Handle \d+ Edging)$")
 
@@ -84,16 +85,32 @@ def check(pattern) -> list:
     prev_chains = None
     body_width = None
     total_rows = 0
+    # A scarf's fringe/tassels end-prep rows sit on the two ends before the
+    # border, so the border's sides run up their row-ends too (loopdreams
+    # builds 64 sts on 20 body rows + 2 prep rows, not 60). Counted for the
+    # cornered border check only.
+    end_prep_rows = 0
+    # Rows after the last body row that are neither body rows nor end-prep
+    # rows. The border's sides may run up their row-ends too, so the cornered
+    # border check stands aside when there are any.
+    unread_after_body = 0
 
     rim_width, rim_label = None, None
     first_width, first_label = None, None
     for row in pattern.rows:
         if row.label == "Border":
-            issues.extend(_check_border(row, body_width, total_rows, ratio_overrides))
+            issues.extend(_check_border(row, body_width, total_rows, ratio_overrides,
+                                        end_prep_rows, unread_after_body))
             continue
+
+        if _BODY_ROW.match(row.label):
+            unread_after_body = 0
+        elif not _END_PREP_LABEL.match(row.label):
+            unread_after_body += 1
 
         prep = _END_PREP_LABEL.match(row.label)
         if prep:
+            end_prep_rows += 1
             # Worked into the edge it names: the first end into the unused
             # loops of the foundation chain, under Row 1's sts; the second
             # into the last row. Neither changes the running count.
@@ -1634,7 +1651,172 @@ def _check_gusset_transition(row, held_clause, bridge_clause, in_count, in_label
     return []
 
 
-def _check_border(row, body_width, total_rows, ratio_overrides):
+# ----------------------------------------------------------------------
+# LoopDreams' cornered flat border (Square Coaster edge finishes)
+# ----------------------------------------------------------------------
+#
+# One round worked around a flat body: a corner, the top edge (the last row's
+# sts), a corner, a side (the row-ends), and so on round, closing in the
+# corner it began in (loopdreams builders.ts buildSquareCoasterBorderRow).
+# The round's total is knowable: corners, plus each edge's sts, which plain,
+# ribbed, crab-stitch and picot work 1 to 1 into the W - 2 sts (W = the last
+# row's count) or R - 2 row-ends (R = body rows) between corners, and shell and
+# scallop spell out as bracket repeats ("[sc in next row-end, skip next
+# row-end, 7 dc in next row-end (shell made)] 3 times"). Picots are not sts.
+#
+# A flat edge's stitch tops are checked too: it must use exactly its W - 2.
+# A side edge's row-ends are not. On a side whose repeat is "anchor, cluster"
+# the generator opens with a bare cluster and fits one more element than
+# R - 2 row-ends hold (squareCoasterSideClause's boost), because a real
+# coaster crocheted that way left a gap without it (2026-08-06, 08-17); why
+# it fits was never settled. Row-end placement is the maker's call there, so
+# only the total is asserted.
+#
+# Matched on the generator's own wording only. Any part not recognised returns
+# None and _check_border carries on as before: an unrecognised border is never
+# guessed at (feedback: parse only what is knowable).
+
+_FB_ST = r"(?:reverse sc|sc)"
+_FB_START = re.compile(rf"\b\d+ {_FB_ST} in same corner st \(first corner begun\)")
+_FB_END = re.compile(r"\.\s*Join with sl st to first\b")
+_FB_OPEN_CORNER = re.compile(rf"^(\d+) {_FB_ST} in same corner st \(first corner begun\)$")
+_FB_CORNER = re.compile(rf"^(\d+) {_FB_ST} in corner st$")
+_FB_CLOSE_CORNER = re.compile(rf"^{_FB_ST} in same corner st as the beginning \(first corner completed\)$")
+_FB_PICOT = r"(?: with \(ch 3, sl st in 3rd ch from hook\) after every \d+(?:st|nd|rd|th) " + _FB_ST + r" \(picot made\))?"
+_FB_FLAT_EACH = re.compile(rf"^{_FB_ST}(?: in the back loop only of| in) each st across flat edge{_FB_PICOT}(?: to the next corner st)?$")
+_FB_SIDE_EACH = re.compile(
+    rf"^working 1 {_FB_ST} per row-end along side edge(?: \(row-ends have no back loop\))?{_FB_PICOT}(?: to the next corner st)?$")
+_FB_SIDE_SKIP_ENDS = "skipping the row-ends of the first and last rows (the corners cover them)"
+_FB_TO_CORNER = "to the next corner st"
+_FB_SINGLE = re.compile(r"^(?:1 )?(sc|sl st|reverse sc) in next (st|row-end)$")
+_FB_EACH_OF = re.compile(rf"^(?:1 )?{_FB_ST} in each of next (\d+) (sts|row-ends)$")
+_FB_SKIP = re.compile(r"^skip next (st|row-end)$")
+_FB_CLUSTER = re.compile(r"^(\d+) dc in next (st|row-end) \((?:shell|scallop) made\)$")
+_FB_GROUP = re.compile(r"^\[(.+)\] (\d+) times?$")
+
+
+def _split_commas(text):
+    """Top-level ", " split that leaves [...] and (...) whole."""
+    parts, depth, cur = [], 0, ""
+    for ch in text:
+        if ch in "[(":
+            depth += 1
+        elif ch in "])":
+            depth -= 1
+        if ch == "," and depth == 0:
+            parts.append(cur.strip())
+            cur = ""
+        else:
+            cur += ch
+    if cur.strip():
+        parts.append(cur.strip())
+    return parts
+
+
+def _fb_unit(tok):
+    """(produces, consumes, kind) for one stitch instruction, or None."""
+    m = _FB_SINGLE.match(tok)
+    if m:
+        return 1, 1, m.group(2)
+    m = _FB_EACH_OF.match(tok)
+    if m:
+        n = int(m.group(1))
+        return n, n, "st" if m.group(2) == "sts" else "row-end"
+    m = _FB_SKIP.match(tok)
+    if m:
+        return 0, 1, m.group(1)
+    m = _FB_CLUSTER.match(tok)
+    if m:
+        return int(m.group(1)), 1, m.group(2)
+    return None
+
+
+def _check_flat_corner_border(row, body_width, total_rows):
+    """Issues for a recognised cornered flat border, or None to fall back."""
+    text = row.raw_text
+    start, end = _FB_START.search(text), _FB_END.search(text)
+    if not start or not end or end.start() <= start.start() or not body_width or not total_rows:
+        return None
+    edges = []          # one {kind: consumed} per edge, between corners
+    produced = 0
+    cur = None
+    opened = closed = False
+    expect_side_tail = False
+    for tok in _split_commas(text[start.start():end.start()]):
+        if tok == _FB_TO_CORNER:
+            continue
+        if tok == _FB_SIDE_SKIP_ENDS:
+            if not expect_side_tail:
+                return None
+            expect_side_tail = False
+            continue
+        if expect_side_tail:
+            return None
+        m = _FB_OPEN_CORNER.match(tok)
+        if m and not opened:
+            opened, produced, cur = True, produced + int(m.group(1)), {}
+            continue
+        if not opened or closed:
+            return None
+        m = _FB_CORNER.match(tok)
+        if m:
+            edges.append(cur)
+            produced, cur = produced + int(m.group(1)), {}
+            continue
+        if _FB_CLOSE_CORNER.match(tok):
+            edges.append(cur)
+            produced, closed, cur = produced + 1, True, None
+            continue
+        if _FB_FLAT_EACH.match(tok):
+            produced += body_width - 2
+            cur["st"] = cur.get("st", 0) + body_width - 2
+            continue
+        if _FB_SIDE_EACH.match(tok):
+            produced += total_rows - 2
+            cur["row-end"] = cur.get("row-end", 0) + total_rows - 2
+            expect_side_tail = True
+            continue
+        g = _FB_GROUP.match(tok)
+        units = [_fb_unit(t) for t in _split_commas(g.group(1))] if g else [_fb_unit(tok)]
+        if any(u is None for u in units):
+            return None
+        times = int(g.group(2)) if g else 1
+        for p, c, kind in units:
+            produced += p * times
+            cur[kind] = cur.get(kind, 0) + c * times
+    if not closed or expect_side_tail or len(edges) != 4 or any(len(e) != 1 for e in edges):
+        return None
+    kinds = [next(iter(e)) for e in edges]
+    if kinds != ["st", "row-end", "st", "row-end"]:
+        return None
+
+    issues = []
+    for i, e in enumerate(edges, 1):
+        used = e.get("st")
+        if used is not None and used != body_width - 2:
+            issues.append(Issue(
+                category="stitch_count", severity="error", location="Border",
+                message=(
+                    f"Border edge {i} works into {used} sts, but the last row's {body_width} sts leave "
+                    f"{body_width - 2} between its corners."
+                ),
+            ))
+    if row.declared_count is not None and produced != row.declared_count:
+        issues.append(Issue(
+            category="stitch_count", severity="error", location="Border",
+            message=(
+                f"Border stitch-count mismatch: its corners and edges make {produced} sts, but the pattern "
+                f"declares {row.declared_count} sts."
+            ),
+        ))
+    return issues
+
+
+def _check_border(row, body_width, total_rows, ratio_overrides, end_prep_rows=0, unread_after_body=0):
+    corner_border = None if unread_after_body else _check_flat_corner_border(
+        row, body_width, total_rows + end_prep_rows if total_rows else total_rows)
+    if corner_border is not None:
+        return corner_border
     issues = []
     bracket_groups = [c for c in row.clauses if c.clause_type == "bracket_group"]
 

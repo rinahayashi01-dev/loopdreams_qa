@@ -5179,3 +5179,43 @@ and issues before and after on unchanged rows. With the pointer added they
 match the same rows without it. Coverage: tests/test_length_check_pointer.py
 (the pointer alone, rows with and without it count the same, near-miss
 wordings are not swallowed).
+
+## Square Coaster borders are counted, shell and scallop included (2026-12-16)
+
+A shell or scallop Square Coaster always came back REVIEW: the border's side
+repeats ("[sc in next row-end, skip next row-end, 7 dc in next row-end (shell
+made)] 3 times") were unknown clauses to the bracket-group evaluator, so the
+total was "Cannot fully verify". A wrong stated total stayed REVIEW. Plain,
+ribbed, crab-stitch and picot borders weren't checked at all: a border with no
+bracket groups was never added up, so a wrong total PASSed.
+
+`_check_flat_corner_border` reads loopdreams' cornered flat border
+(buildSquareCornerBorderRow) in the generator's own wording: the corners, the
+flat edges ("each st across flat edge", W - 2 sts with W the last row's count),
+the sides ("1 sc per row-end", R - 2 row-ends), and the shell and scallop
+repeats with their fillers. Picots are not sts, as the generator counts them.
+It asserts:
+
+- the total against the stated count (error);
+- each flat edge working exactly its W - 2 sts (error).
+
+It does not assert a side's row-ends. On a side whose repeat is "anchor,
+cluster" the generator opens with a bare cluster and fits one more element
+than R - 2 row-ends strictly hold (squareCoasterSideClause's boost). That
+comes from crocheted coasters (2026-08-06, 08-17), and why it fits was never
+settled, so it is the maker's call, not a count.
+
+A scarf's end-prep rows (fringe, tassels) lengthen the sides: 20 body rows + 2
+prep rows give 64, not 60. They are added to R. Any other unread row between the
+body and the border makes the check stand aside, since its row-ends can't be
+known. Wording it doesn't recognise falls back to `_check_border`'s old path
+unchanged, so nothing is guessed.
+
+Results: 36 dry-run coasters (all six finishes × sc, hdc, dc × 4 and 5 in) all
+PASS; 12 shell and scallop ones were REVIEW before. The 100 batch-case payloads
+give identical statuses and issues before and after. Three of them now take
+this path (the bordered hdc coaster, Scarf advanced and Scarf fl sc, whose 870
+and 690 are now summed). Mutations: a stated total +4 FAILs on every finish; a
+top edge 1 st short or with one shell too many FAILs.
+Coverage: tests/test_square_coaster_border_count.py with real builder output
+(tests/data/square_coaster_borders.json).
