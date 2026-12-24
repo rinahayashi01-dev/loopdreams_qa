@@ -387,6 +387,17 @@ _RE_ROW_AS_END_PASS_FOUNDATION = re.compile(
 )
 
 
+# The same pass opening ribbing worked straight up from the end (loopdreams
+# buildPostRibbingPanel, 2026-12-24): it turns on a counted chain, and the rows
+# after it are worked into its stitches, not into a strip's own chain.
+_RE_ROW_AS_END_PASS_UP = re.compile(
+    r"Row\s*(?P<row>\d+)[.:]?\s+Ribbing\s*\(Panel\s*(?P<panel>[12])\)\s*:\s*"
+    + _END_SC_PASS +
+    r"\s*(?P<turn>Ch\s*\d+\s*\(counts as first [a-z]+\),\s*turn)\.?\s*\(\s*(?P<badge>\d+)\s*sts?\s*\)\.?",
+    re.I,
+)
+
+
 def _end_pass_ok(m, first):
     """The end named is the one worked, in the stitch the count names."""
     st = (m.group("st1") or m.group("st2")).lower()
@@ -414,6 +425,19 @@ def _parse_instructions_chunk(raw_text: str, pattern: Pattern, custom_compound, 
     # pattern until neither finds anything left, rather than assuming at
     # most one such row per chunk.
     while True:
+        um = _RE_ROW_AS_END_PASS_UP.search(blob)
+        if um and _end_pass_ok(um, um.group("panel") == "1"):
+            row_start = int(um.group("row"))
+            rr = RoundRow(label=f"Row {row_start}", row_start=row_start, row_end=row_start,
+                          raw_text=um.group(0), declared_count=int(um.group("badge")),
+                          also_declared_count=int(um.group("inline")), component=component)
+            rr.clauses = tokenize_round(
+                f"Join yarn, ch 1, {um.group('st3').lower()} in each st across. {um.group('turn')}", custom_compound)
+            rr.scarf_end = "first" if um.group("chain") else "second"
+            rr.doubled_last_ch = bool(um.group("doubled"))
+            found_rows.append(rr)
+            blob = blob[: um.start()] + blob[um.end():]
+            continue
         em = _RE_ROW_AS_END_PASS_FOUNDATION.search(blob)
         if em and _end_pass_ok(em, em.group("panel") == "1" if em.group("panel") else None):
             row_start = int(em.group("row"))

@@ -245,7 +245,7 @@ _RE_COLOUR_DESIGNATOR = re.compile(
 # Since loopdreams' one-measurement-style change (2026-11-10) every length
 # also gives cm after a slash: "Body measures approximately 67 in / 170 cm."
 _RE_BODY_LENGTH_CHECKPOINT = re.compile(
-    r"^body\s+measures\s+approximately\s+[\d.]+\s*in(?:\s*/\s*[\d.]+\s*cm)?\.?$", re.I
+    r"^(?:body|ribbing)\s+measures\s+approximately\s+[\d.]+\s*in(?:\s*/\s*[\d.]+\s*cm)?\.?$", re.I
 )
 # "(Check your length now: see Pattern Notes.)" -- loopdreams' pointer on the
 # row before a flat body's last row (Dishcloth, Blanket, Placemat, Scarf;
@@ -255,6 +255,13 @@ _RE_BODY_LENGTH_CHECKPOINT = re.compile(
 # through as a no-op.
 _RE_LENGTH_CHECK_POINTER = re.compile(
     r"^\(check\s+your\s+length\s+now:\s+see\s+pattern\s+notes\.?\)\.?$", re.I
+)
+# "(To keep the ribs lined up, fphdc around each st that stands toward you and
+# bphdc around each st that sits back)." -- loopdreams' note on the first row back
+# of post-stitch ribbing (2026-12-24). It restates the row; exact wording only.
+_RE_RIBS_LINED_UP = re.compile(
+    r"^\(to keep the ribs lined up, fp(h?dc) around each st that stands toward you and "
+    r"bp\1 around each st that sits back\.?\)\.?$", re.I
 )
 # "Magic ring" -- opens a continuous-spiral or joined-round construction
 # (real samples: Amigurumi Ball/Cone/Limb, Coaster, Mittens -- loopdreams
@@ -807,11 +814,14 @@ class _Patterns:
         # Throw Blanket and 46 of a waffle Tote Bag going unverified, i.e.
         # nothing at all checking the stitch maths on either.
         #
+        # "each of next 2 sts" is one stitch per post, as 2x2 ribbing says it
+        # (2026-12-24); only with a count, or "each of next st" would read.
+        #
         # Named groups, because adding a leading capture would otherwise
         # renumber the existing ones and silently change what `count` reads.
         self.around_post = re.compile(
             rf"^(?:(?P<lead>\d+)\s+)?(?P<stitch>{stitch_alt})\s+around\s+(?:the\s+)?"
-            rf"(?:posts?\s+of\s+)?{_POS}\s*(?P<count>\d+)?\s*{_NOUN}$", re.I
+            rf"(?:posts?\s+of\s+)?(?:each\s+of\s+(?=\w+\s+\d))?{_POS}\s*(?P<count>\d+)?\s*{_NOUN}$", re.I
         )
         # "fptr around the 2 skipped sts" -- the second half of a crossed pair
         # (Celtic weave). Those stitches were already consumed by the "skip
@@ -1425,6 +1435,7 @@ def _classify(part: str, patterns: _Patterns, custom_compound: frozenset) -> Sti
             or _RE_INLINE_COLOUR_CHANGE.match(p) or _RE_COLOUR_DESIGNATOR.match(p)
             or _RE_WORKING_LAST_INTO_CH.match(p)
             or _RE_BODY_LENGTH_CHECKPOINT.match(p) or _RE_LENGTH_CHECK_POINTER.match(p)
+            or _RE_RIBS_LINED_UP.match(p)
             or _RE_DO_NOT_JOIN_OR_TURN.match(p)
             or _RE_DO_NOT_TWIST.match(p)
             or _RE_OPPOSITE_SIDE_CHAIN.match(p) or _RE_STUFF_NOTE.match(p)
