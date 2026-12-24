@@ -55,6 +55,14 @@ class RoundRow:
     # scarf end-prep row's "(32 sc; ...)" beside its "(32 sts)". The two must
     # agree (checks/stitch_count.py).
     also_declared_count: Optional[int] = None
+    # A ribbing panel's opening row: which end of the scarf's body its sc pass
+    # works across, "first" (the foundation) or "second" (the last row). Its
+    # count must be that end's (checks/stitch_count.py).
+    scarf_end: Optional[str] = None
+    # That pass (or a fringe/tassels end row) works a stitch in each chain and 2
+    # in the last. The first chain is skipped, so it makes as many stitches as
+    # the foundation has chains.
+    doubled_last_ch: bool = False
     referenced_rows: list = field(default_factory=list)   # e.g. [2, 3] for "Repeat Rows 2-3"
     # Which independently-numbered piece this row belongs to (e.g. "BACK
     # PANEL", "SLEEVES (MAKE 2)"), None for single-piece patterns (every

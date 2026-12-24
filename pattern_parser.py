@@ -337,7 +337,7 @@ _RE_ROW_AS_EDGE_FOUNDATION = re.compile(
     # from_pattern_json writes every row ("Row 111: ..."), so it is accepted
     # here too; the older badge form ("Row 136 With RS ...") still matches.
     r"(?:Ribbing\s*\(Panel\s*\d+\)\s*:\s*)?"
-    r"With\s+RS\s+facing,?\s+join\s+yarn\s+to\s+the\s+(?:first|last)\s+stitch\s+of\s+the\s+"
+    r"With\s+RS\s+facing,?\s+join\s+(?:yarn|Colour\s+\d+|White)\s+to\s+the\s+(?:first|last)\s+stitch\s+of\s+the\s+"
     r"(?:sc\s+row|foundation\s+chain|final\s+row)\.?"
     # Current phrasing (loopdreams, same-day follow-up to PR #333): the
     # preliminary sc pass across the raw edge is now folded directly into
@@ -348,6 +348,49 @@ _RE_ROW_AS_EDGE_FOUNDATION = re.compile(
     r"\s+Ch\s*(\d+),?\s*turn\.?\s*\(\s*~?\s*(\d+)\s*sts?\s*\)\.?",
     re.I,
 )
+
+
+# A coloured scarf names its yarn: "join Colour 1 to ...".
+_JOIN_YARN = r"join\s+(?:yarn|Colour\s+\d+|White)"
+# The sc pass across one short end of a scarf's body (loopdreams builders.ts
+# scarfEndScPass, 2026-12-23), shared by a ribbing panel's opening row and the
+# fringe/tassels end rows. The maker's corner is named by hand. Worked by the
+# stitches above the foundation chain, or by its chains on sedge, whose N - 1
+# chains take 2 sc in the last; on moss and linen the last row's ch-1 sps count
+# as its sc do. Every form is one sc per stitch of that end.
+_END_SC_PASS = (
+    r"With RS facing and (?:"
+    r"(?P<chain>the foundation chain) along the top, " + _JOIN_YARN +
+    r" at the right-hand corner \(the left-hand corner if you crochet left-handed\), ch 1\. "
+    r"Working into the unused loops on the underside of the foundation chain, (?P<st1>[a-z]+) "
+    r"(?:at the base of the corner st and at the base of each st across"
+    r"|(?P<doubled>in the same ch and in each ch across, with 2 (?P=st1) in the last ch))"
+    r"|the final row of the body along the top, " + _JOIN_YARN +
+    r" at the right-hand corner \(the left-hand corner if you crochet left-handed\), ch 1\. "
+    r"(?P<st2>[A-Za-z]+) in the same st(?: and in each st|, then in each ch-1 sp and in each (?P=st2)) across"
+    r"), ending at the opposite corner \((?P<inline>\d+) (?P<st3>[a-z]+)"
+    r"(?:; the \d+ chains skipped at the start of the first row count as one st, so they get just 1 [a-z]+, "
+    r"in the chain beside the next st)?"
+    r"(?:; the turning chain at one corner counts as a st)?"
+    r"(?:; don['\u2019]t work into the slip knot(?: or the chain skipped at the start of the first row)?)?\)\."
+)
+_RE_END_SC_PASS = re.compile(_END_SC_PASS, re.I)
+_RE_NAMED_GROUP = re.compile(r"\(\?P<\w+>")
+# A ribbing panel opening on that pass: "Ribbing (Panel 1): With RS facing and
+# the foundation chain along the top, join yarn at ... (32 sc; ...). Ch 13,
+# turn. (32 sts)".
+_RE_ROW_AS_END_PASS_FOUNDATION = re.compile(
+    r"Row\s*(?P<row>\d+)[.:]?\s+(?:Ribbing\s*\(Panel\s*(?P<panel>[12])\)\s*:\s*)?"
+    + _END_SC_PASS +
+    r"\s*Ch\s*(?P<ch>\d+),?\s*turn\.?\s*\(\s*(?P<badge>\d+)\s*sts?\s*\)\.?",
+    re.I,
+)
+
+
+def _end_pass_ok(m, first):
+    """The end named is the one worked, in the stitch the count names."""
+    st = (m.group("st1") or m.group("st2")).lower()
+    return st == m.group("st3").lower() and (first is None or first == bool(m.group("chain")))
 
 
 def _parse_instructions_chunk(raw_text: str, pattern: Pattern, custom_compound, component):
@@ -371,6 +414,20 @@ def _parse_instructions_chunk(raw_text: str, pattern: Pattern, custom_compound, 
     # pattern until neither finds anything left, rather than assuming at
     # most one such row per chunk.
     while True:
+        em = _RE_ROW_AS_END_PASS_FOUNDATION.search(blob)
+        if em and _end_pass_ok(em, em.group("panel") == "1" if em.group("panel") else None):
+            row_start = int(em.group("row"))
+            _set_foundation(int(em.group("ch")), False)
+            rr = RoundRow(label=f"Row {row_start}", row_start=row_start, row_end=row_start,
+                          raw_text=em.group(0), declared_count=int(em.group("badge")),
+                          also_declared_count=int(em.group("inline")), component=component)
+            rr.clauses = tokenize_round("ch " + em.group("ch"))
+            rr.scarf_end = "first" if em.group("chain") else "second"
+            rr.doubled_last_ch = bool(em.group("doubled"))
+            found_rows.append(rr)
+            blob = blob[: em.start()] + blob[em.end():]
+            fm = em
+            continue
         fm = _RE_ROW_AS_FOUNDATION.search(blob) or _RE_ROW_AS_EDGE_FOUNDATION.search(blob)
         if not fm:
             break
@@ -608,12 +665,13 @@ _RE_END_PREP_ROW = re.compile(
     r"^(?:Row\s*\d+\s*:\s*)?(?P<label>Fringe|Tassels)\s*:\s*"
     r"Prepare the (?P<end>first|second) end for the (?:fringe|tassels), which (?:is|are) "
     r"(?:knotted on|attached) last\.\s*"
-    r"With RS facing, join yarn to (?:"
+    r"(?:(?P<pass>" + _RE_NAMED_GROUP.sub("(?:", _END_SC_PASS.replace("(?P=st1)", "[a-z]+").replace("(?P=st2)", "[a-z]+")) + r")|"
+    r"With RS facing, " + _JOIN_YARN + r" to (?:"
     r"(?P<chain>the foundation chain) at the right-hand corner, ch 1\. Working into the unused loops "
     r"on the underside of the foundation chain, (?P<st1>[a-z]+) in the same ch and in each ch across"
     r"|the final row at the right-hand corner, ch 1\. (?P<st2>[A-Za-z]+) in the same st and in each st across"
     r"), ending at the opposite corner \((?P<inline>\d+) (?P<st3>[a-z]+)"
-    r"(?:; don['’]t work into the slip knot)?\)\.\s*Fasten off\.\s*"
+    r"(?:; don['’]t work into the slip knot)?\)\.)\s*Fasten off\.\s*"
     r"\(\s*(?P<badge>\d+)\s*sts?\s*\)\.?$",
     re.I,
 )
@@ -680,15 +738,25 @@ def _parse_finishing(section: Section, pattern: Pattern):
         # "sc in each st across" against the row it is worked into: the first
         # end against Row 1, the second against the last row. Only this exact
         # shape is read; anything else falls through and stays unverified.
+        # Since 2026-12-23 the pass is scarfEndScPass's (_END_SC_PASS); the older
+        # wording is still read for patterns saved with it.
         prep = _RE_END_PREP_ROW.match(blob)
-        st = prep and (prep.group("st1") or prep.group("st2")).lower()
-        if prep and st == prep.group("st3").lower() and (
-                (prep.group("end").lower() == "first") == bool(prep.group("chain"))):
-            badge = int(prep.group("badge"))
+        prep_is_first = prep and prep.group("end").lower() == "first"
+        if prep and prep.group("pass"):
+            end_pass = _RE_END_SC_PASS.match(prep.group("pass"))
+            st = (end_pass.group("st1") or end_pass.group("st2")).lower()
+            prep_ok = _end_pass_ok(end_pass, prep_is_first)
+            inline = int(end_pass.group("inline"))
+        elif prep:
+            st = (prep.group("st1") or prep.group("st2")).lower()
+            prep_ok = st == prep.group("st3").lower() and prep_is_first == bool(prep.group("chain"))
             inline = int(prep.group("inline"))
+        if prep and prep_ok:
+            badge = int(prep.group("badge"))
             rr = RoundRow(label=f"{prep.group('label').title()} prep, {prep.group('end').lower()} end",
                           row_start=-1, row_end=-1, raw_text=blob, declared_count=badge,
                           also_declared_count=inline)
+            rr.doubled_last_ch = bool(prep.group("pass") and end_pass.group("doubled"))
             rr.clauses = tokenize_round(f"Join yarn, ch 1, {st} in each st across. Fasten off",
                                         custom_compound)
             pattern.rows.append(rr)
