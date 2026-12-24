@@ -5219,3 +5219,29 @@ and 690 are now summed). Mutations: a stated total +4 FAILs on every finish; a
 top edge 1 st short or with one shell too many FAILs.
 Coverage: tests/test_square_coaster_border_count.py with real builder output
 (tests/data/square_coaster_borders.json).
+
+## A scarf's ends: coloured joins, named corners, ch-1 sps (2026-12-23)
+
+Two things. A coloured scarf's ribbing opens "join Colour 1 to ..." and only
+"join yarn to" was read, so the strip's chain was missed and its first row was
+checked against the body's foundation (a false FAIL); its fringe and tassel end
+rows were unread (REVIEW). And loopdreams reworded both ends (scarfEndScPass):
+the end is held along the top, the corner is named for both hands, moss and
+linen name their ch-1 sps, and sedge works 2 sc in the last chain because its
+foundation has N - 1.
+
+`_END_SC_PASS` reads that wording once, for a ribbing panel's opening row and
+for the fringe/tassels end rows; the older wording is still read, coloured or
+not. A panel's pass is now also checked against the end it works across (Row 1
+or the last body row) and against its own inline count, and sedge's "2 sc in
+the last ch" against the foundation chain. Which wording a body should get is
+otherwise not checked here (plain "each st" on moss still passes); loopdreams'
+own tests pin that. The cornered-border check reads the foundation edge ("working along the foundation chain, sc in the
+free loop at the base of each st" / "of each chain", one fewer) and moss/linen's
+"in each sc and in each ch-1 sp".
+
+Results: 585 local builder payloads (nine stitches, every end finish, ribbing
+type, border and corner, one and two colours) all PASS. The 39 production
+payloads in the old wording go from 36 PASS / 2 REVIEW / 1 FAIL to 39 PASS.
+Merge this before the loopdreams change: the old checker FAILs the new rows.
+Coverage: tests/test_scarf_end_rows.py (tests/data/scarf_ends_2026_12.json).

@@ -97,7 +97,15 @@ def check(pattern) -> list:
 
     rim_width, rim_label = None, None
     first_width, first_label = None, None
+    body_end = None  # (count, label) of a scarf's last body row, once ribbing starts
     for row in pattern.rows:
+        if row.doubled_last_ch and pattern.foundation_chain not in (None, row.declared_count):
+            issues.append(Issue(
+                category="stitch_count", severity="error", location=row.label,
+                message=(f"{row.label} works 1 in each foundation chain and 2 in the last, which on a "
+                         f"{pattern.foundation_chain}-chain foundation (first chain skipped) makes "
+                         f"{pattern.foundation_chain} sts, but it declares {row.declared_count}."),
+            ))
         if row.label == "Border":
             issues.extend(_check_border(row, body_width, total_rows, ratio_overrides,
                                         end_prep_rows, unread_after_body))
@@ -187,6 +195,18 @@ def check(pattern) -> list:
             prev_groups = None
             body_width = row.declared_count if row.declared_count is not None else body_width
             continue
+
+        if row.scarf_end:
+            if body_end is None:
+                body_end = (prev_count, prev_label)
+            end_count, end_label = (first_width, first_label) if row.scarf_end == "first" else body_end
+            for what, count in ((f"{end_label} has", end_count), ("its own text says", row.also_declared_count)):
+                if count is not None and count != row.declared_count:
+                    issues.append(Issue(
+                        category="stitch_count", severity="error", location=row.label,
+                        message=(f"{row.label} works sc across the scarf's {row.scarf_end} end and declares "
+                                 f"{row.declared_count} sts, but {what} {count}."),
+                    ))
 
         if row.clauses and all(c.clause_type in _NO_OP_TYPES for c in row.clauses):
             if len(row.clauses) == 1 and row.clauses[0].clause_type == "chain":
@@ -1684,6 +1704,13 @@ _FB_CORNER = re.compile(rf"^(\d+) {_FB_ST} in corner st$")
 _FB_CLOSE_CORNER = re.compile(rf"^{_FB_ST} in same corner st as the beginning \(first corner completed\)$")
 _FB_PICOT = r"(?: with \(ch 3, sl st in 3rd ch from hook\) after every \d+(?:st|nd|rd|th) " + _FB_ST + r" \(picot made\))?"
 _FB_FLAT_EACH = re.compile(rf"^{_FB_ST}(?: in the back loop only of| in) each st across flat edge{_FB_PICOT}(?: to the next corner st)?$")
+# Moss and linen edges count their ch-1 sps as they do their sc.
+_FB_FLAT_SPACES = re.compile(r"^(?:reverse sc|sc) in each sc and in each ch-1 sp across flat edge to the next corner st$")
+# A flat piece's second flat edge is its foundation chain (loopdreams
+# foundationEdgeClause).
+_FB_FOUNDATION = "working along the foundation chain"
+_FB_FOUNDATION_EACH = re.compile(
+    rf"^{_FB_ST} in the free loop (at the base of each st|of each chain) to the next corner st$")
 _FB_SIDE_EACH = re.compile(
     rf"^working 1 {_FB_ST} per row-end along side edge(?: \(row-ends have no back loop\))?{_FB_PICOT}(?: to the next corner st)?$")
 _FB_SIDE_SKIP_ENDS = "skipping the row-ends of the first and last rows (the corners cover them)"
@@ -1741,7 +1768,7 @@ def _check_flat_corner_border(row, body_width, total_rows):
     produced = 0
     cur = None
     opened = closed = False
-    expect_side_tail = False
+    expect_side_tail = on_foundation = False
     for tok in _split_commas(text[start.start():end.start()]):
         if tok == _FB_TO_CORNER:
             continue
@@ -1767,8 +1794,20 @@ def _check_flat_corner_border(row, body_width, total_rows):
             edges.append(cur)
             produced, closed, cur = produced + 1, True, None
             continue
-        if _FB_FLAT_EACH.match(tok):
+        if _FB_FLAT_EACH.match(tok) or _FB_FLAT_SPACES.match(tok):
             produced += body_width - 2
+            cur["st"] = cur.get("st", 0) + body_width - 2
+            continue
+        if tok == _FB_FOUNDATION:
+            on_foundation = True
+            continue
+        m = _FB_FOUNDATION_EACH.match(tok)
+        if m and on_foundation:
+            # Sedge's Ch N starts N sts on N - 1 chains, so its edge has one
+            # fewer to work between the corners than its last row.
+            on_foundation = False
+            n = body_width - (3 if m.group(1) == "of each chain" else 2)
+            produced += n
             cur["st"] = cur.get("st", 0) + body_width - 2
             continue
         if _FB_SIDE_EACH.match(tok):
@@ -1784,7 +1823,7 @@ def _check_flat_corner_border(row, body_width, total_rows):
         for p, c, kind in units:
             produced += p * times
             cur[kind] = cur.get(kind, 0) + c * times
-    if not closed or expect_side_tail or len(edges) != 4 or any(len(e) != 1 for e in edges):
+    if not closed or expect_side_tail or on_foundation or len(edges) != 4 or any(len(e) != 1 for e in edges):
         return None
     kinds = [next(iter(e)) for e in edges]
     if kinds != ["st", "row-end", "st", "row-end"]:
