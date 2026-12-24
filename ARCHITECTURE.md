@@ -5245,3 +5245,21 @@ type, border and corner, one and two colours) all PASS. The 39 production
 payloads in the old wording go from 36 PASS / 2 REVIEW / 1 FAIL to 39 PASS.
 Merge this before the loopdreams change: the old checker FAILs the new rows.
 Coverage: tests/test_scarf_end_rows.py (tests/data/scarf_ends_2026_12.json).
+
+## Post-stitch ribbing worked up from a scarf's ends (2026-12-24)
+
+loopdreams rebuilt front/back post, 1x1 and 2x2 scarf ribbing: no longer a
+sideways strip, but full-width rows on each end (buildPostRibbingPanel). The
+panel's opening sc pass now turns on a counted chain, so
+`_RE_ROW_AS_END_PASS_UP` reads it as a row whose stitches the next row works
+into, and leaves the foundation alone. The rib rows need no new grammar.
+
+`_check_flat_corner_border` now adds up sides that state "about N sc evenly
+along side edge/body/ribbing" and the sc rows' ends, so those borders (square
+corners) have their totals checked; they were skipped before. Two informational
+sentences are read by exact wording: "Ribbing measures approximately ..." and
+"(To keep the ribs lined up, ...)".
+
+Results: 585 local builder scarves PASS, 39 older production payloads PASS.
+Slip-stitch ribbing, and post-stitch ribbing saved as strips, read as before.
+Coverage: tests/test_scarf_post_ribbing.py.

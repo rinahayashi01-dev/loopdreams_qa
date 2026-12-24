@@ -1713,6 +1713,15 @@ _FB_FOUNDATION_EACH = re.compile(
     rf"^{_FB_ST} in the free loop (at the base of each st|of each chain) to the next corner st$")
 _FB_SIDE_EACH = re.compile(
     rf"^working 1 {_FB_ST} per row-end along side edge(?: \(row-ends have no back loop\))?{_FB_PICOT}(?: to the next corner st)?$")
+# A side of taller rows states its own total ("about 76 sc evenly along body
+# (about 2 in each row-end)"); one that crosses post-stitch ribbing at both ends
+# (loopdreams buildPostRibbedBorderRow) names each stretch.
+_FB_SIDE_EVENLY = re.compile(
+    rf"^(?:working )?about (\d+) {_FB_ST} evenly along (?:side edge|ribbing|body)"
+    r"(?: \([^()]*\)| at the same rate)?( to the next corner st)?$")
+_FB_SC_ROW_END = re.compile(rf"^1 {_FB_ST} in end of (?:next )?sc row$")
+_FB_RIB_SIDE = ("working along long side, skipping the end of the outermost ribbing row at each end "
+                "(the corners cover them): ")
 _FB_SIDE_SKIP_ENDS = "skipping the row-ends of the first and last rows (the corners cover them)"
 _FB_TO_CORNER = "to the next corner st"
 _FB_SINGLE = re.compile(r"^(?:1 )?(sc|sl st|reverse sc) in next (st|row-end)$")
@@ -1769,7 +1778,7 @@ def _check_flat_corner_border(row, body_width, total_rows):
     cur = None
     opened = closed = False
     expect_side_tail = on_foundation = False
-    for tok in _split_commas(text[start.start():end.start()]):
+    for tok in _split_commas(text[start.start():end.start()].replace(_FB_RIB_SIDE, "")):
         if tok == _FB_TO_CORNER:
             continue
         if tok == _FB_SIDE_SKIP_ENDS:
@@ -1814,6 +1823,16 @@ def _check_flat_corner_border(row, body_width, total_rows):
             produced += total_rows - 2
             cur["row-end"] = cur.get("row-end", 0) + total_rows - 2
             expect_side_tail = True
+            continue
+        m = _FB_SIDE_EVENLY.match(tok)
+        if m:
+            produced += int(m.group(1))
+            cur["row-end"] = cur.get("row-end", 0) + int(m.group(1))
+            expect_side_tail = bool(m.group(2)) and "along ribbing" not in tok
+            continue
+        if _FB_SC_ROW_END.match(tok):
+            produced += 1
+            cur["row-end"] = cur.get("row-end", 0) + 1
             continue
         g = _FB_GROUP.match(tok)
         units = [_fb_unit(t) for t in _split_commas(g.group(1))] if g else [_fb_unit(tok)]

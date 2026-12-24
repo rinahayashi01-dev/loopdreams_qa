@@ -1,0 +1,5141 @@
+{
+"dc_ribbing_2x2_sc_square": {
+"title": "Scarf - dc_ribbing_2x2_sc_square",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 2,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "dc",
+"definition": "dc stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sl st",
+"definition": "slip stitch"
+},
+{
+"abbr": "sc",
+"definition": "single crochet"
+},
+{
+"abbr": "hdc",
+"definition": "half double crochet"
+},
+{
+"abbr": "fphdc",
+"definition": "front post half double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "bphdc",
+"definition": "back post half double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227"
+],
+"design_grid": null,
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 32,
+"instructions": "Ch 34.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 32,
+"instructions": "Skip the first 3 chains from the hook (they count as this row's first stitch, so the foundation chain has 2 more chains than this row has stitches). Dc in the next chain and in each ch across. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3 (the 3 chains skipped at the start of the previous row). Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Fasten off, weave in ends. Body measures approximately 19 in / 48 cm.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 32,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc at the base of the corner st and at the base of each st across, ending at the opposite corner (32 sc; the 3 chains skipped at the start of the first row count as one st, so they get just 1 sc, in the chain beside the next st; don't work into the slip knot). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2 (fphdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops) (bphdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. (To keep the ribs lined up, fphdc around each st that stands toward you and bphdc around each st that sits back). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 32,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st and in each st across, ending at the opposite corner (32 sc; the turning chain at one corner counts as a st). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 54,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 55,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 56,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 57,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 58,
+"stitch_count": 256,
+"instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) — that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 sc evenly along ribbing (1 in each row-end), 1 sc in end of sc row, about 76 sc evenly along body (about 2 in each row-end), 1 sc in end of next sc row, about 7 sc evenly along ribbing at the same rate to the next corner st, 3 sc in corner st, sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 sc evenly along ribbing (1 in each row-end), 1 sc in end of sc row, about 76 sc evenly along body (about 2 in each row-end), 1 sc in end of next sc row, about 7 sc evenly along ribbing at the same rate to the next corner st, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (256 sts)",
+"section": null
+}
+]
+},
+"dc_ribbing_front-back-post_none_square_2col": {
+"title": "Scarf - dc_ribbing_front-back-post_none_square_2col",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 2,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "dc",
+"definition": "dc stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sc",
+"definition": "single crochet"
+},
+{
+"abbr": "fpdc",
+"definition": "front post double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice)"
+},
+{
+"abbr": "bpdc",
+"definition": "back post double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227",
+"#4F7942"
+],
+"design_grid": [
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227",
+"#C9A227"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+],
+[
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942",
+"#4F7942"
+]
+],
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 32,
+"instructions": "With Colour 2, Ch 34.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 32,
+"instructions": "Skip the first 3 chains from the hook (they count as this row's first stitch, so the foundation chain has 2 more chains than this row has stitches). Dc in the next chain and in each ch across. The right side (RS) is the side on which this row ends on the right when the foundation is at the bottom; clip a marker to it. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 32,
+"instructions": "With Colour 2, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3 (the 3 chains skipped at the start of the previous row), changing to Colour 1 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 32,
+"instructions": "With Colour 1, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 2 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 32,
+"instructions": "With Colour 2, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 1 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 32,
+"instructions": "With Colour 1, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 2 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 32,
+"instructions": "With Colour 2, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 1 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 32,
+"instructions": "With Colour 1, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 2 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 32,
+"instructions": "With Colour 2, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 1 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 32,
+"instructions": "With Colour 1, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 2 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 32,
+"instructions": "With Colour 2, skip first st (the chain already ‘fills’ that slot), 30 dc in next 30 sts, at the end of the row, dc in top of the ch-3, changing to Colour 1 in the last st. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 32,
+"instructions": "With Colour 1 (cut Colour 2, leaving a 6 in / 15 cm tail — it is not used again on this piece), skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across to the ch-3 at the end of the row, dc in top of the ch-3. Fasten off, weave in ends. Body measures approximately 19 in / 48 cm.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 32,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join Colour 1 at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc at the base of the corner st and at the base of each st across, ending at the opposite corner (32 sc; the 3 chains skipped at the start of the first row count as one st, so they get just 1 sc, in the chain beside the next st; don't work into the slip knot). Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st (fpdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice), bpdc around next st (bpdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice); rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. (To keep the ribs lined up, fpdc around each st that stands toward you and bpdc around each st that sits back). Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 32,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join Colour 1 at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st and in each st across, ending at the opposite corner (32 sc; the turning chain at one corner counts as a st). Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Ch 3 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last st, dc in top of the ch-3. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+}
+]
+},
+"moss_ribbing_1x1_crab-stitch_rounded": {
+"title": "Scarf - moss_ribbing_1x1_crab-stitch_rounded",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 4.4,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "moss",
+"definition": "moss stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sl st",
+"definition": "slip stitch"
+},
+{
+"abbr": "sc",
+"definition": "single crochet"
+},
+{
+"abbr": "reverse sc",
+"definition": "reverse single crochet (crab stitch): sc worked backwards along the round, from left to right (right to left if you crochet left-handed), each one into the next st in that direction"
+},
+{
+"abbr": "hdc",
+"definition": "half double crochet"
+},
+{
+"abbr": "dc",
+"definition": "double crochet"
+},
+{
+"abbr": "fphdc",
+"definition": "front post half double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "bphdc",
+"definition": "back post half double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "sp",
+"definition": "space: a gap you work into, such as the gap under a chain or between two stitches. Insert the hook into the gap, not into the chain or a stitch"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227"
+],
+"design_grid": null,
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 33,
+"instructions": "Foundation: Ch 34.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 33,
+"instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, skip 1 st, sc in next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 54,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 55,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 56,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 57,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 58,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 59,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 60,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 61,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 62,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 63,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 64,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 65,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 66,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 67,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 68,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 69,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 70,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 71,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 72,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 73,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 74,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 75,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 76,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 77,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 78,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 79,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 80,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 81,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 82,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 83,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 84,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 85,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Fasten off, weave in ends. Body measures approximately 19 in / 48 cm.",
+"section": null
+},
+{
+"row_number": 86,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc at the base of the corner st and at the base of each st across, ending at the opposite corner (33 sc; don't work into the slip knot). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 87,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 88,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st (fphdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops), bphdc around next st (bphdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops); rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 89,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around next st, fphdc around next st; rep from * to last 2 sts, bphdc around next st, hdc in top of the ch-2. (To keep the ribs lined up, fphdc around each st that stands toward you and bphdc around each st that sits back). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 90,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 91,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around next st, fphdc around next st; rep from * to last 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 92,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 93,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around next st, fphdc around next st; rep from * to last 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 94,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 95,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st, then in each ch-1 sp and in each sc across, ending at the opposite corner (33 sc). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 96,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 97,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 98,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around next st, fphdc around next st; rep from * to last 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 99,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 100,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around next st, fphdc around next st; rep from * to last 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 101,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 102,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around next st, fphdc around next st; rep from * to last 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 103,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around next st, bphdc around next st; rep from * to last 2 sts, fphdc around next st, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 104,
+"stitch_count": 282,
+"instructions": "Border: With RS facing and the row you just finished along the top, rejoin yarn in the st at its left-hand end (the right-hand end if you crochet left-handed, working right to left throughout) — that row is the stitch edge, not row-ends. Working left to right (do not turn), work reverse sc (crab st) in each st around — (reverse sc, reverse hdc, reverse dc) in same corner st (first corner begun), reverse sc in each st across flat edge to the next corner st, (reverse sc, reverse hdc, reverse dc, reverse hdc, reverse sc) in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 reverse sc evenly along ribbing (1 in each row-end), 1 reverse sc in end of sc row, about 84 reverse sc evenly along body (1 in each row-end), 1 reverse sc in end of next sc row, about 7 reverse sc evenly along ribbing at the same rate to the next corner st, (reverse sc, reverse hdc, reverse dc, reverse hdc, reverse sc) in corner st, reverse sc in each st across flat edge to the next corner st, (reverse sc, reverse hdc, reverse dc, reverse hdc, reverse sc) in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 reverse sc evenly along ribbing (1 in each row-end), 1 reverse sc in end of sc row, about 84 reverse sc evenly along body (1 in each row-end), 1 reverse sc in end of next sc row, about 7 reverse sc evenly along ribbing at the same rate to the next corner st, (reverse hdc, reverse sc) in same corner st as the beginning (first corner completed). Join with sl st to first reverse sc. Fasten off, weave in ends. (282 sts)",
+"section": null
+}
+]
+},
+"sedge_ribbing_2x2_sc_square": {
+"title": "Scarf - sedge_ribbing_2x2_sc_square",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 2.5,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "sedge",
+"definition": "sedge stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sl st",
+"definition": "slip stitch"
+},
+{
+"abbr": "sc",
+"definition": "single crochet"
+},
+{
+"abbr": "hdc",
+"definition": "half double crochet"
+},
+{
+"abbr": "dc",
+"definition": "double crochet"
+},
+{
+"abbr": "fphdc",
+"definition": "front post half double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "bphdc",
+"definition": "back post half double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227"
+],
+"design_grid": null,
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 33,
+"instructions": "Foundation: Ch 33.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 33,
+"instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Hdc in the next chain, dc in the same chain. *skip 2 chains, (sc, hdc, dc) in next chain (sedge made); rep from * 9 more times, sc in last chain. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 33,
+"instructions": "Hdc in first st, dc in next st. *skip 2 sts, (sc, hdc, dc) in next st (sedge made); rep from * 9 more times, sc in last st. Fasten off, weave in ends. Body measures approximately 19 in / 48 cm.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc in the same ch and in each ch across, with 2 sc in the last ch, ending at the opposite corner (33 sc; don't work into the slip knot or the chain skipped at the start of the first row). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st (bphdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops), hdc in top of the ch-2 (fphdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. (To keep the ribs lined up, fphdc around each st that stands toward you and bphdc around each st that sits back). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 54,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 55,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 56,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 57,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 58,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 59,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st and in each st across, ending at the opposite corner (33 sc). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 60,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 61,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 62,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 63,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 64,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 65,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 66,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 67,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 68,
+"stitch_count": 250,
+"instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) — that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 sc evenly along ribbing (1 in each row-end), 1 sc in end of sc row, about 72 sc evenly along body (about 3 for every 2 row-ends: 2 sc in one row-end, 1 sc in the next), 1 sc in end of next sc row, about 7 sc evenly along ribbing at the same rate to the next corner st, 3 sc in corner st, sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 sc evenly along ribbing (1 in each row-end), 1 sc in end of sc row, about 72 sc evenly along body (about 3 for every 2 row-ends: 2 sc in one row-end, 1 sc in the next), 1 sc in end of next sc row, about 7 sc evenly along ribbing at the same rate to the next corner st, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (250 sts)",
+"section": null
+}
+]
+},
+"waffle_ribbing_front-back-post_sc_square": {
+"title": "Scarf - waffle_ribbing_front-back-post_sc_square",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 3,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "waffle",
+"definition": "waffle stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sl st",
+"definition": "slip stitch"
+},
+{
+"abbr": "sc",
+"definition": "single crochet"
+},
+{
+"abbr": "dc",
+"definition": "double crochet"
+},
+{
+"abbr": "fpdc",
+"definition": "front post double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice)"
+},
+{
+"abbr": "bpdc",
+"definition": "back post double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227"
+],
+"design_grid": null,
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 33,
+"instructions": "Foundation: Ch 35.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 33,
+"instructions": "Skip the first 2 chains from the hook (they don't count as a stitch). Dc in the next chain and in each ch across. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st (fpdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice), dc in next 2 sts; rep from * 9 more times, fpdc around next st, dc in last st. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 54,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 55,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 56,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 57,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 58,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 59,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, dc in next 2 sts; rep from * 9 more times, fpdc around next st, at the end of the row, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 60,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *dc in next st, fpdc around next 2 sts; rep from * 9 more times, dc in next st, at the end of the row, dc in top of the ch-2. Fasten off, weave in ends. Body measures approximately 19.5 in / 50 cm.",
+"section": null
+},
+{
+"row_number": 61,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc at the base of the corner st and at the base of each st across, ending at the opposite corner (33 sc; don't work into the slip knot). Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 62,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 63,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st (bpdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, then [yo, pull through 2 loops] twice); rep from * to last 2 sts, fpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 64,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bpdc around next st, fpdc around next st; rep from * to last 2 sts, bpdc around next st, dc in top of the ch-2. (To keep the ribs lined up, fpdc around each st that stands toward you and bpdc around each st that sits back). Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 65,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last 2 sts, fpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 66,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bpdc around next st, fpdc around next st; rep from * to last 2 sts, bpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 67,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last 2 sts, fpdc around next st, dc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 68,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st and in each st across, ending at the opposite corner (33 sc; the turning chain at one corner counts as a st). Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 69,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), dc in each st across. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 70,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last 2 sts, fpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 71,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bpdc around next st, fpdc around next st; rep from * to last 2 sts, bpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 72,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last 2 sts, fpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 73,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bpdc around next st, fpdc around next st; rep from * to last 2 sts, bpdc around next st, dc in top of the ch-2. Ch 2 (counts as first dc), turn.",
+"section": null
+},
+{
+"row_number": 74,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fpdc around next st, bpdc around next st; rep from * to last 2 sts, fpdc around next st, dc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 75,
+"stitch_count": 268,
+"instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) — that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 8 sc evenly along ribbing (about 3 for every 2 row-ends: 2 sc in one row-end, 1 sc in the next), 1 sc in end of sc row, about 79 sc evenly along body (about 4 for every 3 row-ends: 2 sc in one row-end, 1 sc in each of the next 2), 1 sc in end of next sc row, about 8 sc evenly along ribbing at the same rate to the next corner st, 3 sc in corner st, sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 8 sc evenly along ribbing (about 3 for every 2 row-ends: 2 sc in one row-end, 1 sc in the next), 1 sc in end of sc row, about 79 sc evenly along body (about 4 for every 3 row-ends: 2 sc in one row-end, 1 sc in each of the next 2), 1 sc in end of next sc row, about 8 sc evenly along ribbing at the same rate to the next corner st, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (268 sts)",
+"section": null
+}
+]
+},
+"sc_ribbing_2x2_sc_square": {
+"title": "Scarf - sc_ribbing_2x2_sc_square",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 4.4,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "sc",
+"definition": "sc stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sl st",
+"definition": "slip stitch"
+},
+{
+"abbr": "hdc",
+"definition": "half double crochet"
+},
+{
+"abbr": "fphdc",
+"definition": "front post half double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "bphdc",
+"definition": "back post half double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227"
+],
+"design_grid": null,
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 32,
+"instructions": "Ch 33.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 32,
+"instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 54,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 55,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 56,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 57,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 58,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 59,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 60,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 61,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 62,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 63,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 64,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 65,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 66,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 67,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 68,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 69,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 70,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 71,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 72,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 73,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 74,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 75,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 76,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 77,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 78,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 79,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 80,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 81,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 82,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 83,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 84,
+"stitch_count": 32,
+"instructions": "Sc in each st across, ch 1, turn.",
+"section": null
+},
+{
+"row_number": 85,
+"stitch_count": 32,
+"instructions": "Sc in each st across. Fasten off, weave in ends. Body measures approximately 19 in / 48 cm.",
+"section": null
+},
+{
+"row_number": 86,
+"stitch_count": 32,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc at the base of the corner st and at the base of each st across, ending at the opposite corner (32 sc; don't work into the slip knot). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 87,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 88,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2 (fphdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops) (bphdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 89,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. (To keep the ribs lined up, fphdc around each st that stands toward you and bphdc around each st that sits back). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 90,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 91,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 92,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 93,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 94,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 95,
+"stitch_count": 32,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st and in each st across, ending at the opposite corner (32 sc). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 96,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 97,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 98,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 99,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 100,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 101,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 102,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 103,
+"stitch_count": 32,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 3 sts, fphdc around each of next 2 sts, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 104,
+"stitch_count": 280,
+"instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) — that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 9 sc evenly along ribbing (about 5 for every 4 row-ends: 2 sc in one row-end, 1 sc in each of the next 3), 1 sc in end of sc row, about 84 sc evenly along body (1 in each row-end), 1 sc in end of next sc row, about 9 sc evenly along ribbing at the same rate to the next corner st, 3 sc in corner st, sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 9 sc evenly along ribbing (about 5 for every 4 row-ends: 2 sc in one row-end, 1 sc in each of the next 3), 1 sc in end of sc row, about 84 sc evenly along body (1 in each row-end), 1 sc in end of next sc row, about 9 sc evenly along ribbing at the same rate to the next corner st, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (280 sts)",
+"section": null
+}
+]
+},
+"moss_ribbing_2x2_sc_square": {
+"title": "Scarf - moss_ribbing_2x2_sc_square",
+"gauge_sts_per_in": 4,
+"gauge_rows_per_in": 4.4,
+"yarn_weight_name": "Medium",
+"hook_label": "5 mm",
+"abbreviations": [
+{
+"abbr": "moss",
+"definition": "moss stitch"
+},
+{
+"abbr": "ch",
+"definition": "chain"
+},
+{
+"abbr": "sl st",
+"definition": "slip stitch"
+},
+{
+"abbr": "sc",
+"definition": "single crochet"
+},
+{
+"abbr": "hdc",
+"definition": "half double crochet"
+},
+{
+"abbr": "fphdc",
+"definition": "front post half double crochet (yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "bphdc",
+"definition": "back post half double crochet (yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops)"
+},
+{
+"abbr": "st",
+"definition": "stitch"
+},
+{
+"abbr": "sts",
+"definition": "stitches"
+},
+{
+"abbr": "sp",
+"definition": "space: a gap you work into, such as the gap under a chain or between two stitches. Insert the hook into the gap, not into the chain or a stitch"
+},
+{
+"abbr": "rep",
+"definition": "repeat"
+},
+{
+"abbr": "rs",
+"definition": "right side"
+},
+{
+"abbr": "ws",
+"definition": "wrong side"
+}
+],
+"palette": [
+"#C9A227"
+],
+"design_grid": null,
+"rows": [
+{
+"row_number": 1,
+"stitch_count": 33,
+"instructions": "Foundation: Ch 34.",
+"section": null
+},
+{
+"row_number": 2,
+"stitch_count": 33,
+"instructions": "Skip the first chain from the hook (it doesn't count as a stitch). Sc in the next chain and in each ch across. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 3,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, skip 1 st, sc in next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 4,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 5,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 6,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 7,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 8,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 9,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 10,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 11,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 12,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 13,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 14,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 15,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 16,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 17,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 18,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 19,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 20,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 21,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 22,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 23,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 24,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 25,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 26,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 27,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 28,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 29,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 30,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 31,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 32,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 33,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 34,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 35,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 36,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 37,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 38,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 39,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 40,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 41,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 42,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 43,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 44,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 45,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 46,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 47,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 48,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 49,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 50,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 51,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 52,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 53,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 54,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 55,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 56,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 57,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 58,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 59,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 60,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 61,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 62,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 63,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 64,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 65,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 66,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 67,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 68,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 69,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 70,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 71,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 72,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 73,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 74,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 75,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 76,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 77,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 78,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 79,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 80,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 81,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 82,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 83,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 84,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Ch 1, turn.",
+"section": null
+},
+{
+"row_number": 85,
+"stitch_count": 33,
+"instructions": "Sc in first st, *ch 1, sc in next ch-1 sp, skip next st; rep from * 15 more times. Fasten off, weave in ends. Body measures approximately 19 in / 48 cm.",
+"section": null
+},
+{
+"row_number": 86,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 1): With RS facing and the foundation chain along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Working into the unused loops on the underside of the foundation chain, sc at the base of the corner st and at the base of each st across, ending at the opposite corner (33 sc; don't work into the slip knot). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 87,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 88,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st (bphdc: yo, insert hook from the back around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops), hdc in top of the ch-2 (fphdc: yo, insert hook from the front around the post of the st below, yo and pull up a loop, yo and pull through all 3 loops). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 89,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. (To keep the ribs lined up, fphdc around each st that stands toward you and bphdc around each st that sits back). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 90,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 91,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 92,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 93,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 94,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 95,
+"stitch_count": 33,
+"instructions": "Ribbing (Panel 2): With RS facing and the final row of the body along the top, join yarn at the right-hand corner (the left-hand corner if you crochet left-handed), ch 1. Sc in the same st, then in each ch-1 sp and in each sc across, ending at the opposite corner (33 sc). Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 96,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), hdc in each st across. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 97,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 98,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 99,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 100,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 101,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 102,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), fphdc around next st, *bphdc around each of next 2 sts, fphdc around each of next 2 sts; rep from * to last 3 sts, bphdc around each of next 2 sts, hdc in top of the ch-2. Ch 2 (counts as first hdc), turn.",
+"section": null
+},
+{
+"row_number": 103,
+"stitch_count": 33,
+"instructions": "Skip first st (the chain already ‘fills’ that slot), *fphdc around each of next 2 sts, bphdc around each of next 2 sts; rep from * to last 4 sts, fphdc around each of next 2 sts, bphdc around next st, hdc in top of the ch-2. Fasten off, weave in ends. Ribbing measures approximately 2.5 in / 6.5 cm.",
+"section": null
+},
+{
+"row_number": 104,
+"stitch_count": 274,
+"instructions": "Border: With RS facing and the row you just finished along the top, join yarn in the st at its right-hand end (the left-hand end if you crochet left-handed) — that row is the stitch edge, not row-ends. Ch 1, 2 sc in same corner st (first corner begun), sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 sc evenly along ribbing (1 in each row-end), 1 sc in end of sc row, about 84 sc evenly along body (1 in each row-end), 1 sc in end of next sc row, about 7 sc evenly along ribbing at the same rate to the next corner st, 3 sc in corner st, sc in each st across flat edge to the next corner st, 3 sc in corner st, working along long side, skipping the end of the outermost ribbing row at each end (the corners cover them): about 7 sc evenly along ribbing (1 in each row-end), 1 sc in end of sc row, about 84 sc evenly along body (1 in each row-end), 1 sc in end of next sc row, about 7 sc evenly along ribbing at the same rate to the next corner st, sc in same corner st as the beginning (first corner completed). Join with sl st to first sc. Fasten off, weave in ends. (274 sts)",
+"section": null
+}
+]
+}
+}
