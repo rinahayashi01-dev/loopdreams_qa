@@ -91,11 +91,13 @@ def _is_horizontal_stripe_grid(grid):
     return len({row[0] for row in grid}) >= 2
 
 
-def _even_stripe_rows(grid):
+def _even_stripe_rows(grid, join_top=True):
     """evenStripeRows: a stripe grid (top row first) with every stripe but the
     topmost an even number of rows. Bottom-up, each stripe's top edge moves
     down to an even row, but never below 2 rows above where it starts; the
-    topmost stripe takes what is left.
+    topmost stripe takes what is left. A topmost stripe of a single row takes
+    the colour of the stripe below, unless it is the only row in its colour
+    (2026-12-29); join_top=False is the rule before that.
 
     Runs are compared on the raw cell, as the generator does. _compare labels
     off-palette colours "White" only after this, so two different off-palette
@@ -116,7 +118,14 @@ def _even_stripe_rows(grid):
         while pos < new_end:
             out.append(list(row))
             pos += 1
+    if join_top and len(out) >= 3 and out[-1][0] != out[-2][0] and any(r[0] == out[-1][0] for r in out[:-1]):
+        out[-1] = list(out[-2])
     return list(reversed(out))
+
+
+# even_stripes for a piece saved before 2026-12-29, whose leftover top row kept
+# its own colour.
+UNJOINED = "unjoined"
 
 
 def _resize_nn(grid, cols, rows, even_stripes=False):
@@ -130,7 +139,7 @@ def _resize_nn(grid, cols, rows, even_stripes=False):
     as the generator's resizeGridNN does since 2026-11-21 (_even_stripe_rows)."""
     plain = _resize_plain_nn(grid, cols, rows)
     if even_stripes and rows >= 3 and _is_horizontal_stripe_grid(grid):
-        return _even_stripe_rows(plain)
+        return _even_stripe_rows(plain, join_top=even_stripes != UNJOINED)
     return plain
 
 
@@ -1163,6 +1172,13 @@ def _compare(pattern, design, actual, width, folded, unread=(), directs=None, dr
     correct_name = names[0]
     if _agrees_per_row(base, per_res, correct_name, actual, directs):
         return _coverage(actual, unread)
+    # A flat piece saved while a leftover top row still stood as a stripe of its
+    # own (before 2026-12-29). Correct as saved, so it passes.
+    if even:
+        old = dict(_candidate_expectations(labelled, width, rows, folded, UNJOINED, fold_row))
+        old_res = {res: dict(_candidate_expectations(labelled, res, rows, folded, UNJOINED, fold_row)) for res in resolutions}
+        if _agrees_per_row(old, old_res, correct_name, actual, directs):
+            return _coverage(actual, unread)
     # A linen tote saved before its extra row moved to the fold (2026-12-02):
     # the pair of faces stretched to the body's row count. Still a correct
     # pattern as saved, so it passes; anything else is still checked below.
