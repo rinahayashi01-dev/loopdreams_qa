@@ -81,6 +81,15 @@ class TestEvenStripeResample(unittest.TestCase):
             self.assertEqual(got[:-1], want[:len(got) - 1], rows)
             self.assertTrue(all(n == 2 for _, n in _runs(out)[:-1]), _runs(out))
 
+    def test_a_leftover_top_row_joins_the_stripe_below(self):
+        def up(cs, flag=True):
+            grid = [[c] * 3 for c in reversed(cs)]
+            return "".join(r[0] for r in reversed(co._resize_nn(grid, 3, len(cs), even_stripes=flag)))
+        self.assertEqual(up("aabba"), "aabbb")
+        self.assertEqual(up("aabba", co.UNJOINED), "aabba")
+        self.assertEqual(up("aabbc"), "aabbc")   # the only row of c
+        self.assertEqual(up("aabbaa"), "aabbaa")
+
     def test_a_two_row_piece_keeps_both_colours(self):
         self.assertEqual({r[0] for r in co._resize_nn([[A], [B]], 1, 2, even_stripes=True)}, {A, B})
 

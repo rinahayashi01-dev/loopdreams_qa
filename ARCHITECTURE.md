@@ -5263,3 +5263,21 @@ sentences are read by exact wording: "Ribbing measures approximately ..." and
 Results: 585 local builder scarves PASS, 39 older production payloads PASS.
 Slip-stitch ribbing, and post-stitch ribbing saved as strips, read as before.
 Coverage: tests/test_scarf_post_ribbing.py.
+
+## A leftover top row joins the stripe below (2026-12-29)
+
+A flat striped piece with an odd number of rows used to end on a one-row
+stripe. loopdreams' evenStripeRows now works that row in the colour of the
+stripe below, so the last stripe is 3 rows, unless it is the only row in its
+colour. `_even_stripe_rows` does the same, and `even_stripe_resize_parity.json`
+was regenerated from the generator (12 of 150 cases changed).
+
+Patterns saved before this keep their one-row stripe and are correct as saved,
+so `_compare` also accepts the earlier rule (`UNJOINED`), as it does for older
+linen totes. Merge this before the loopdreams change. The wizard's own grid
+already has the row joined, so the old checker reads those patterns too, but a
+grid the generator has to resample to an odd row count (12 of the 150 parity
+cases) would no longer match it.
+
+Results: 238 local builder payloads in the new form and 194 in the old all
+PASS. Coverage: tests/test_even_flat_stripes.py.
