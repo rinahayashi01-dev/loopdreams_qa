@@ -98,6 +98,10 @@ loopdreams_qa/
     completeness.py             Missing sections / undefined abbrs / unclear repeats / etc.
   tests/
     test_pipeline.py             Regression tests (run: python -m unittest discover -s tests)
+  .github/
+    workflows/tests.yml          Runs every test on pull requests and on main
+    run_tests.py                 Fails if a test goes missing or is skipped unannounced
+  requirements-test.in, .txt     What the tests need, and the exact locked versions
 ```
 
 ## Next steps (not yet built)
@@ -5281,3 +5285,20 @@ cases) would no longer match it.
 
 Results: 238 local builder payloads in the new form and 194 in the old all
 PASS. Coverage: tests/test_even_flat_stripes.py.
+
+## Tests run on every pull request (2027-01-01)
+
+loopdreams releases fetch this repository's main, and nothing tested a change
+before it was merged. `.github/workflows/tests.yml` now runs the whole suite on
+pull requests and on main, on Python 3.14, as releases do today. It can only
+read the repository and holds no secrets. Actions are fixed to full commits
+and packages to versions and hashes (`requirements-test.txt`).
+
+Three OCR tests in test_extraction.py failed on a Mac with an Intel build of
+Pillow. They need `pdf2image` and `pytesseract` to import, not the tesseract
+program, so locked packages are enough. No test changed.
+
+`.github/run_tests.py` also fails when the number of tests isn't the one it
+expects, or when a test is skipped without being listed. A pull request that
+adds tests updates that number. One skip is listed: TestScarfPattern in test_pipeline.py
+(5 tests) reads the Jun 26 scarf PDF, which has never been in the repository.

@@ -1,0 +1,8 @@
+# What the tests need beyond the standard library: the PDF and OCR fallback in
+# extraction.py. Checking patterns from JSON, as releases do, needs none of it.
+# After an edit, rebuild requirements-test.txt with the command at its top, on the
+# Python version in .github/workflows/tests.yml. Its date leaves out releases
+# less than two weeks old: move it forward on purpose.
+pdfplumber
+pdf2image
+pytesseract
