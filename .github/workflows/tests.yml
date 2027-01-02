@@ -1,0 +1,41 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Reads this public repository and nothing else. No secrets belong here.
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: Checker tests
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The folder is the package's name, so a renamed fork works too.
+          path: loopdreams_qa
+          persist-credentials: false
+
+      # loopdreams releases use the runner's own Python, 3.14 as of January 2027.
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14.11"
+
+      - name: Install test packages
+        timeout-minutes: 3
+        run: |
+          python -m pip install --disable-pip-version-check --require-hashes --no-deps -r loopdreams_qa/requirements-test.txt
+          python -m pip check
+
+      - name: Run every test
+        timeout-minutes: 3
+        run: python loopdreams_qa/.github/run_tests.py
